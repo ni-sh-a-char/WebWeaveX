@@ -28,7 +28,7 @@ jobs:
           pip install -e ".[dev]"
 
       - name: Import validation
-        run: python -c "import webweavex; assert webweavex.__version__ == '3.0.1'"
+        run: python -c "import webweavex; assert webweavex.__version__ == '3.1.0'"
 
       - name: Run tests with scoped coverage
         run: python -m pytest -q
@@ -37,4 +37,4 @@ jobs:
         run: python -m build
 
       - name: Verify wheel artifact
-        run: test -f dist/webweavex-3.0.1-py3-none-any.whl
+        run: test -f dist/webweavex-3.1.0-py3-none-any.whl
