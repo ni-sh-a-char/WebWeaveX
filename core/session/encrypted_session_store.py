@@ -28,7 +28,7 @@ def save_encrypted_session(
     return {
         "saved": True,
         "path": str(target),
-        "algorithm": "kaalka",
+        "algorithm": "kaalka+aes-256-gcm",
         "bounded": True,
     }
 
@@ -74,6 +74,6 @@ def load_encrypted_session(
     return {
         "available": True,
         "session": decrypted.get("session", {}),
-        "algorithm": "kaalka",
+        "algorithm": "kaalka+aes-256-gcm",
         "bounded": True,
     }

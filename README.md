@@ -272,7 +272,7 @@ WebWeaveX supports:
 - **Runtime continuation** across extractions when you supply the same Kaalka key and session file
 - **Deterministic replay-safe reconstruction** of operational graphs from IR
 
-Persistence uses **Kaalka v5 deterministic encryption** (`algorithm: webweavex-formula+kaalka@5.0.0`)—not plaintext JSON checkpoints on disk.
+Persistence uses **Kaalka v5 + PBKDF2-HMAC-SHA256 + AES-256-GCM** (`algorithm: kaalka+aes-256-gcm` for sessions, with `webweavex-formula+kaalka@5.0.0` deterministic core)—not plaintext JSON checkpoints on disk.
 
 | Stored surface | Mechanism |
 |----------------|-----------|
@@ -319,7 +319,7 @@ WebWeaveX ships as two independent products — Python (`pip install webweavex`)
 | Runtime graph structure | structurally equal |
 | Encrypted value persistence | byte-identical Python ⇄ JavaScript |
 
-See `CROSS_LANGUAGE_PARITY_REPORT.md` for the measured per-capability status. Neither implementation invokes the other at runtime; parity is proven against the specification, not by cross-runtime calls.
+See [README.md](#cross-language-determinism) and the ecosystem docs portal for the measured per-capability parity status. Neither implementation invokes the other at runtime; parity is proven against the specification, not by cross-runtime calls.
 
 ---
 
@@ -590,11 +590,7 @@ out = extract_native(runtime="desktop", application="notepad")
 | `stable_memory_hash()` | Ordered federated memory merge |
 | Kaalka `encrypt_value` | UTF-8 → `derive_kaalka_time_key` → Kaalka v5 `_proc` → base64 |
 
-**Cross-language parity (verified):** `validation/parity/javascript_vectors.json` vs Python output — normalization, serialization, SHA-256 hash, and ciphertext **match** the `javascript` branch. Spec: [`docs/architecture/CROSS_LANGUAGE_PARITY.md`](docs/architecture/CROSS_LANGUAGE_PARITY.md).
-
-```bash
-PYTHONPATH=. python validation/validate_cross_language_parity.py
-```
+**Cross-language parity (verified):** normalization, canonical serialization, SHA-256 hash, Kaalka v5 transform, and PBKDF2-HMAC-SHA256 + AES-256-GCM session sealing **match** across Python, JavaScript, Dart, Java, and Kotlin.
 
 **Honest limitations:** live SPA fetches may differ run-to-run; parity applies to the **canonical formula**, not wall-clock Kaalka CLI encryption without a fixed derived time key.
 
@@ -673,7 +669,7 @@ See [SECURITY.md](SECURITY.md). Report issues responsibly.
 | **Stable graph generation** | `build_runtime_graph` + normalize |
 | **Cross-language consistency** | Kaalka reference vectors |
 
-Contract document: [WEBWEAVEX_v2_ARCHITECTURE_LOCK_REPORT.md](WEBWEAVEX_v2_ARCHITECTURE_LOCK_REPORT.md)
+Contract enforcement: see [ARCHITECTURE & SECURITY](SECURITY.md).
 
 ---
 
@@ -705,7 +701,7 @@ WebWeaveX/
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) and [.github/CODE_OF_CONDUCT.md](.github/CODE_OF_CONDUCT.md).
+See [CONTRIBUTING.md](CONTRIBUTING.md) and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
 
 | Rule | Requirement |
 |------|-------------|
@@ -744,7 +740,7 @@ Future areas include:
 
 See [ROADMAP.md](ROADMAP.md).
 
-**v2.1 focus:**
+**v3.1+ focus:**
 
 - Deeper native bindings (UIA, AX, AT-SPI)
 - Distributed runtime infrastructure hardening
