@@ -1,3 +1,6 @@
+## [3.1.1] - 2026-12-28
+- Restored README CommonMark/npm rendering layout, linked external repository metadata for npmjs.com, and synced v3.1.1.
+
 ## [3.1.0] - 2026-12-28
 - Synchronized 5-SDK release with PBKDF2-HMAC-SHA256 + AES-256-GCM over Kaalka v5 (`kaalka-gcm-v1:`).
 - Fixed `runCanonicalPipeline` target/kind extraction, exported AES-256-GCM helpers via `src/index.ts`, and aligned lint/typecheck/parity gates.

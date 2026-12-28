@@ -9,7 +9,7 @@ import {
 } from "../src/index.js";
 
 async function main() {
-  assert.equal(VERSION, "3.1.0");
+  assert.equal(VERSION, "3.1.1");
 
   const input = new UniversalInput({
     source: "hello webweavex",
