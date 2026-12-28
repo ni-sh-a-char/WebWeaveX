@@ -1,4 +1,4 @@
-# WebWeaveX Dart SDK — Architecture
+# WebWeaveX Dart SDK â€” Architecture
 
 ## System Architecture
 
