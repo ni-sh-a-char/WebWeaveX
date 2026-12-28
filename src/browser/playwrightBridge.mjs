@@ -5,7 +5,30 @@
  * Input: JSON on argv[2] or stdin — { url, user_agent, viewport, locale,
  *   timezone_id, headers, cookies }
  */
+import { existsSync } from "node:fs";
 import { chromium } from "playwright";
+
+function resolveChromiumLaunchOptions() {
+  const defaultPath = chromium.executablePath();
+  if (defaultPath && existsSync(defaultPath)) {
+    return { headless: true };
+  }
+  const candidates = [
+    process.env.PLAYWRIGHT_EXECUTABLE_PATH,
+    "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+    "/usr/bin/google-chrome",
+    "/usr/bin/chromium",
+    "/usr/bin/chromium-browser",
+    "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+  ].filter(Boolean);
+  for (const p of candidates) {
+    if (existsSync(p)) {
+      return { headless: true, executablePath: p };
+    }
+  }
+  return { headless: true };
+}
 
 async function main() {
   const cfg = JSON.parse(process.argv[2] ?? "{}");
@@ -24,7 +47,7 @@ async function main() {
   };
   let browser = null;
   try {
-    browser = await chromium.launch({ headless: true });
+    browser = await chromium.launch(resolveChromiumLaunchOptions());
     const ctx = await browser.newContext({
       userAgent: cfg.user_agent || undefined,
       viewport: cfg.viewport || { width: 1280, height: 720 },

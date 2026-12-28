@@ -24,14 +24,38 @@ export class RuntimePhase {
 (RuntimePhase.prototype as Record<string, any>)["RECONSTRUCTION"] = (RuntimePhase as Record<string, any>)["RECONSTRUCTION"];
 (RuntimePhase.prototype as Record<string, any>)["GRAPH"] = (RuntimePhase as Record<string, any>)["GRAPH"];
 export class UniversalInput {
-  constructor(source: any, source_type: any = "auto", url: any = "", path: any = "", session: any = null, options: any = {}, tick: any = 0) {
-    this.source = source;
-    this.source_type = source_type;
-    this.url = url;
-    this.path = path;
-    this.session = session;
-    this.options = options;
-    this.tick = tick;
+  constructor(
+    source: any,
+    source_type: any = "auto",
+    url: any = "",
+    path: any = "",
+    session: any = null,
+    options: any = {},
+    tick: any = 0,
+    previous_session: any = null,
+  ) {
+    if (source !== null && typeof source === "object" && !Array.isArray(source)) {
+      const cfg = source as Record<string, any>;
+      this.source = cfg.source ?? cfg.url ?? cfg.path ?? "";
+      this.source_type = cfg.sourceType ?? cfg.source_type ?? "auto";
+      this.sourceType = this.source_type;
+      this.url = cfg.url ?? "";
+      this.path = cfg.path ?? "";
+      this.session = cfg.session ?? null;
+      this.options = cfg.options ?? {};
+      this.tick = cfg.tick ?? 0;
+      this.previous_session = cfg.previousSession ?? cfg.previous_session ?? null;
+    } else {
+      this.source = source;
+      this.source_type = source_type;
+      this.sourceType = source_type;
+      this.url = url;
+      this.path = path;
+      this.session = session;
+      this.options = options;
+      this.tick = tick;
+      this.previous_session = previous_session;
+    }
   }
   to_dict(): any {
     return {"source": this.source, "source_type": this.source_type, "url": this.url, "path": this.path, "session": py.or2(this.session, () => ({})), "options": py.pyDict(py.sorted(py.items(this.options))), "tick": this.tick, "bounded": true};
@@ -77,6 +101,8 @@ export interface UniversalInput {
   options?: Record<string, unknown>;
   tick?: number;
   sourceType?: string;
+  previous_session?: string | null;
+  previousSession?: string | null;
 }
 
 /* structural input shape: the pipeline accepts plain objects (Python takes

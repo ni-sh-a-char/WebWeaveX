@@ -103,6 +103,15 @@ export {
   KAALKA_ALGORITHM,
   KAALKA_NPM_VERSION,
 } from "./crypto/kaalkaRuntime.js";
+export {
+  sealKaalkaAesGcm,
+  unsealKaalkaAesGcm,
+  encryptAesGcm,
+  decryptAesGcm,
+  deriveAesGcmKey,
+  KAALKA_AES_GCM_PREFIX,
+  KAALKA_AES_GCM_ALGORITHM,
+} from "./crypto/kaalkaAesGcm.js";
 export { VOLATILE_RUNTIME_KEYS } from "./determinism/normalization.js";
 
 // UniversalInput is a class (runtime value + type) in the spec public API
