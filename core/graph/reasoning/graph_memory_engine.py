@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 from core.graph.graph_reconstruction_engine import bound_graph_memory
 

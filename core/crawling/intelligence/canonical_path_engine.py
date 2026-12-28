@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 from urllib.parse import urlparse, urlunparse
 
 def canonical_paths(urls: list[str]):

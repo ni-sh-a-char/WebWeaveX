@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 def synthesize_knowledge(parts: dict):
     nodes = sorted((parts or {}).keys())

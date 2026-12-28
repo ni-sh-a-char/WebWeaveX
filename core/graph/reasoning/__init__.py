@@ -1,4 +1,4 @@
-﻿from .semantic_path_engine import semantic_paths
+from .semantic_path_engine import semantic_paths
 from .graph_similarity_engine import graph_similarity
 from .graph_diff_engine import graph_diff
 from .graph_search_engine import graph_search

@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 import json
 
 def resume_crawl_v3(checkpoint: dict):

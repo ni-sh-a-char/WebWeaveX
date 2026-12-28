@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 def graph_diff(a: dict, b: dict):
     ae=set((e.get('from'),e.get('to')) for e in (a or {}).get('edges',[]) if isinstance(e,dict))

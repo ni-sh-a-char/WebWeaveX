@@ -1,4 +1,4 @@
-﻿from .semantic_docs_engine import analyze_semantic_docs
+from .semantic_docs_engine import analyze_semantic_docs
 from .semantic_reference_engine import extract_semantic_references
 from .semantic_api_docs_engine import extract_semantic_api_docs
 from .semantic_spec_engine import extract_semantic_specs

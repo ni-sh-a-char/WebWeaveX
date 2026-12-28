@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 def rank_extraction_results(results: list[dict]):
     def key(r: dict):

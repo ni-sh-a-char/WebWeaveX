@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 def build_runtime_graph(runtimes: list[str], services: list[str]):
     rs = sorted(set(runtimes or [])); sv = sorted(set(services or []))

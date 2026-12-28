@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 def build_semantic_chunks(text: str, chunk_size: int = 1200):
     src = text or ""

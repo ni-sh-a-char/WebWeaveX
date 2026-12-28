@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 def source_consensus(sources: list[dict]):
     votes = {}

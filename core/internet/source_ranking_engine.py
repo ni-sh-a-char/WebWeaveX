@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 def rank_sources(urls: list[str]):
     def score(u: str):

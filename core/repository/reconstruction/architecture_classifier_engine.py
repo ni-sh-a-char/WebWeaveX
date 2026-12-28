@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 def classify_architecture(topology: dict, event_graph: dict, deployment: dict):
     styles = ['monolith']

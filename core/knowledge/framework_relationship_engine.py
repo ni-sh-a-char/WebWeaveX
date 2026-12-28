@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 
 def build_framework_relationships(frameworks: list, services: list):

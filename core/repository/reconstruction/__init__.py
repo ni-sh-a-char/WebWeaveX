@@ -1,4 +1,4 @@
-﻿from .topology_reconstruction_engine import reconstruct_topology
+from .topology_reconstruction_engine import reconstruct_topology
 from .event_graph_engine import build_event_graph
 from .ownership_engine import infer_ownership_domains
 from .runtime_graph_engine import build_runtime_graph

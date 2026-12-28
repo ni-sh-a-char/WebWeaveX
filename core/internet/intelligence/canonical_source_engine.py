@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 from urllib.parse import urlparse, urlunparse
 
 def canonicalize_source_set(urls: list[str]):

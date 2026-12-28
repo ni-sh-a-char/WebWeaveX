@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 from .symbol_resolution_engine import resolve_symbols as extract_symbols
 

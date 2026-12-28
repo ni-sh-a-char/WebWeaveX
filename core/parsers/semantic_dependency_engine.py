@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 from .dependency_resolution_engine import resolve_dependencies as extract_manifest_dependencies
 

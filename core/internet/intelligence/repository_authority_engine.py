@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 def score_repository_authority(url: str, stars: int = 0, forks: int = 0):
     u = (url or '').lower()

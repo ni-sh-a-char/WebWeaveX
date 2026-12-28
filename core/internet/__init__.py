@@ -1,4 +1,4 @@
-﻿from .authority_engine import rank_by_authority, score_authority
+from .authority_engine import rank_by_authority, score_authority
 from .canonical_source_engine import canonicalize_sources
 from .citation_chain_engine import extract_citation_chain
 from .contradiction_engine import detect_contradictions

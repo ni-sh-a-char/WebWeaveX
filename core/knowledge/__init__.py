@@ -1,4 +1,4 @@
-﻿from .repository_knowledge_engine import build_repository_knowledge
+from .repository_knowledge_engine import build_repository_knowledge
 from .service_relationship_engine import build_service_relationships
 from .dependency_lineage_engine import build_dependency_lineage
 from .framework_relationship_engine import build_framework_relationships

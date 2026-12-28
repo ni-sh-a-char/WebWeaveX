@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 def inspect_archive(name_or_text: str):
     src = (name_or_text or '').lower()

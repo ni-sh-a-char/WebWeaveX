@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 from core.repository.semantic.semantic_api_engine import reconstruct_semantic_api
 

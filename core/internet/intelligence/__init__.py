@@ -1,4 +1,4 @@
-﻿"""Compatibility shim — canonical internet intelligence is core.internet."""
+"""Compatibility shim — canonical internet intelligence is core.internet."""
 
 from core.internet import (
     canonicalize_sources as canonicalize_source_set,

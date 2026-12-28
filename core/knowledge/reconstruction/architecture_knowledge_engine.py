@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 def build_architecture_knowledge(arch: dict):
     styles=sorted(set(arch.get('styles',[])))

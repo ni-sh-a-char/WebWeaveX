@@ -1,6 +1,9 @@
 # Changelog
 
-## [3.1.0] - 2026-12-28
+## [3.1.1] - 2026-12-28
+- Restored README CommonMark formatting for PyPI, updated badges/test counts (`824 passed`), and resolved all external links to GitHub.
+
+[3.1.0] - 2026-12-28
 - Synchronized 5-SDK release with Kaalka v5 + PBKDF2-HMAC-SHA256 + AES-256-GCM authenticated session encryption (`kaalka-gcm-v1:`).
 - Updated dependencies (`cryptography>=42.0.0`), CI checks, and cross-language E2E verification.
 

@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 def build_event_graph(text: str):
     src = (text or '').lower()

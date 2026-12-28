@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 def semantic_similarity(a: str, b: str):
     sa=set((a or '').lower().split()); sb=set((b or '').lower().split())

@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 def route_format(content_type: str, source_url: str = ""):
     c = (content_type or '').lower()

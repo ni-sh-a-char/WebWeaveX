@@ -1,4 +1,4 @@
-﻿from .semantic_priority_engine import semantic_priority
+from .semantic_priority_engine import semantic_priority
 from .adaptive_recursion_engine import adaptive_recursion
 from .duplicate_frontier_engine import dedup_frontier
 from .frontier_ranking_engine import rank_frontier

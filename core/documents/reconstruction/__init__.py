@@ -1,4 +1,4 @@
-﻿from .semantic_flow_engine import build_semantic_flow
+from .semantic_flow_engine import build_semantic_flow
 from .tutorial_reconstruction_engine import reconstruct_tutorial
 from .concept_graph_engine import build_concept_graph
 from .semantic_chunking_engine import chunk_semantic

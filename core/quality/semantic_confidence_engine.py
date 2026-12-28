@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 def score_semantic_confidence(result: dict):
     has_repo = bool(result.get('content', {}).get('repository'))

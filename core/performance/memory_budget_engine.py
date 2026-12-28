@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 
 def memory_budget(bytes_used: int, limit: int = 1_000_000_000) -> dict:

@@ -1,4 +1,4 @@
-﻿from .parser_sandbox_engine import sandbox_text
+from .parser_sandbox_engine import sandbox_text
 from .timeout_guard_engine import timeout_guard
 from .recursion_guard_engine import recursion_guard
 from .memory_guard_engine import memory_guard

@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 def reconstruct_topology(paths: list[str]):
     modules = sorted(set(paths or []))

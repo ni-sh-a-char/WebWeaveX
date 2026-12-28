@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 from core.documents.intelligence.semantic_outline_engine import extract_semantic_outline as _v14_outline
 from .semantic_reference_engine import extract_semantic_references

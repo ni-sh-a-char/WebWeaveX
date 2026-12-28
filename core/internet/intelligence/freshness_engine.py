@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 def score_freshness(versioned: dict):
     pairs = sorted((versioned or {}).items())

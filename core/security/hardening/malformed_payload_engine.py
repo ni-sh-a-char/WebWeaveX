@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 def malformed_payload_guard(text: str):
     src=(text or '').lower()

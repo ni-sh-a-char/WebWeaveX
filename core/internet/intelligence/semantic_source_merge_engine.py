@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 def merge_semantic_sources(records: list[dict]):
     merged = {}

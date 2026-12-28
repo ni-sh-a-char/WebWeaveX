@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 def parse_semantic_payload(text: str):
     src = text or ''

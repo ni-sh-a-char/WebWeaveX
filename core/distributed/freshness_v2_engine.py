@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 
 def compute_freshness_v2(previous_content_hashes: dict, current_content_hashes: dict):

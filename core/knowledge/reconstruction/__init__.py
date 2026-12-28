@@ -1,4 +1,4 @@
-﻿from .entity_resolution_engine import resolve_entities
+from .entity_resolution_engine import resolve_entities
 from .semantic_identity_engine import build_semantic_identity
 from .concept_graph_engine import build_concept_graph
 from .repository_knowledge_engine import build_repository_knowledge

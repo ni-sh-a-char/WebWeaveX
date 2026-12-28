@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 def build_repository_knowledge(repo: dict):
     nodes=sorted(set(repo.get('symbols',[])+repo.get('dependencies',[])+repo.get('frameworks',[])))

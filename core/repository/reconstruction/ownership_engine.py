@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 def infer_ownership_domains(paths: list[str]):
     domains = {}

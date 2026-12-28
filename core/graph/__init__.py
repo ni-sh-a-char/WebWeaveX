@@ -1,4 +1,4 @@
-﻿from .graph_reconstruction_engine import (
+from .graph_reconstruction_engine import (
     MAX_EDGES,
     MAX_NODES,
     bound_graph_memory,

@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 def resolve_duplicate_sources(items: list[dict]):
     seen=set(); out=[]

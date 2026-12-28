@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 def build_concept_graph(concepts: list[str]):
     c=sorted(set(concepts or []))

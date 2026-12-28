@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 def score_structure_quality(graph: dict):
     n = len((graph or {}).get('nodes', [])); e = len((graph or {}).get('edges', []))

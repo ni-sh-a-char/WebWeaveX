@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 def reconstruct_domain_model(modules: list[str]):
     domains = {}

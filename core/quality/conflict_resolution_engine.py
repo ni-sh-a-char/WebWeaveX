@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 def resolve_conflicts(values: list[str]):
     uniq = sorted(set(values or []))

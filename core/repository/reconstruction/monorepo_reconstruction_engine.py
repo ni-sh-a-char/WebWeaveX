@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 def reconstruct_monorepo(paths: list[str]):
     p = sorted(set(paths or []))

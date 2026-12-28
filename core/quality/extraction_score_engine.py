@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 def score_extraction(result: dict):
     txt = result.get('raw_text', '') or ''

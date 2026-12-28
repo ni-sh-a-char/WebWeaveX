@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 def performance_metrics(durations_ms: dict):
     items=sorted((durations_ms or {}).items())

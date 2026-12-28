@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 def build_distributed_graph(services: list[str], dependencies: list[str]):
     svc = sorted(set(services or []))

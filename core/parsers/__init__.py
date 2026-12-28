@@ -1,4 +1,4 @@
-﻿from .parser_registry import ParserRegistry, parse_source
+from .parser_registry import ParserRegistry, parse_source
 from .parser_budget_engine import ParserBudget, enforce_budget
 from .parser_recovery_engine import recover_syntax
 from .ast_engine import parse_ast

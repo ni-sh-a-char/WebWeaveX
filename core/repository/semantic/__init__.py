@@ -1,4 +1,4 @@
-﻿from .semantic_ast_engine import extract_semantic_ast
+from .semantic_ast_engine import extract_semantic_ast
 from .semantic_symbol_engine import resolve_semantic_symbols
 from .semantic_import_engine import build_semantic_import_graph
 from .semantic_call_graph_engine import build_semantic_call_graph

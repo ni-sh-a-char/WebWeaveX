@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 def bounded_chunks(text: str, chunk_size: int = 4096):
     src = text or ''
