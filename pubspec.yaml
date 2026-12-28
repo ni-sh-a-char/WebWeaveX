@@ -4,7 +4,7 @@ description: >
   Deterministic web extraction, runtime replay, browser reconstruction,
   and cross-language Kaalka parity for AI agents and applications.
 
-version: 3.0.0
+version: 3.1.0
 
 homepage: https://ni-sh-a-char.github.io/WebWeaveX/
 repository: https://github.com/ni-sh-a-char/WebWeaveX/tree/dart

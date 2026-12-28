@@ -201,4 +201,4 @@ export 'src/connectors_runtime/connectors_runtime.dart'
         buildStreamTimeline,
         buildInteractionGraph;
 
-const version = '3.0.0';
+const version = '3.1.0';

@@ -6,6 +6,6 @@ void main() {
     expect(wwx.extractWeb, isNotNull);
     expect(wwx.encryptValue, isNotNull);
     expect(wwx.validateReplayEquivalence, isNotNull);
-    expect(wwx.version, '3.0.0');
+    expect(wwx.version, '3.1.0');
   });
 }
