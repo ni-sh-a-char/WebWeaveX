@@ -1,6 +1,6 @@
 {
   "name": "webweavex",
-  "version": "3.0.0",
+  "version": "3.1.0",
   "description": "Deterministic runtime cognition infrastructure for humans and AI agents — browser-native replay, reconstruction, and authenticated operational continuity.",
   "license": "Apache-2.0",
   "author": "Piyush Mishra <piyushmishra.professional@gmail.com>",
@@ -105,7 +105,7 @@
     "certification:engine-matrix": "python -B tools/convergence/engine_execution_matrix.py",
     "validate:realworld": "npx tsx validation/real_world/validateRealWorld.ts",
     "validate:replay-equivalence": "npx tsx validation/replay/replay_equivalence/validateReplayEquivalenceGate.ts",
-    "prepublishOnly": "npm run build && npm run test && npm run validate:differential && npm run validate:equivalence"
+    "prepublishOnly": "npm run build && npm run typecheck && npm run lint && npm run validate:parity && npm run validate:production && npm run test"
   },
   "dependencies": {
     "fast-deep-equal": "^3.1.3",
