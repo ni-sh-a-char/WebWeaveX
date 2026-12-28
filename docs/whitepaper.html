@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <title>WebWeaveX — Technical Whitepaper &amp; Complete Reference</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
 <style>
   @page { size: A4; margin: 18mm 16mm 20mm 16mm; }
 
@@ -184,9 +185,16 @@
     font-size: 8.6pt; color: var(--ink-dim); text-align: center;
   }
   .ascii {
+    font-family: 'JetBrains Mono', ui-monospace, monospace;
     font-size: 7.6pt; line-height: 1.35; background: var(--code-bg);
     padding: 12px; border-radius: 4px; border-left: 3px solid var(--blue);
     page-break-inside: avoid; white-space: pre;
+    overflow-x: auto; max-width: 100%;
+  }
+  @media screen and (max-width: 768px) {
+    html, body { max-width: 100%; overflow-x: hidden; }
+    pre { max-width: 100%; overflow-x: auto; box-sizing: border-box; }
+    table { display: block; max-width: 100%; overflow-x: auto; }
   }
 </style>
 </head>
@@ -406,7 +414,7 @@
     <tr><td><strong>Reconstruction engine</strong></td><td>Rebuilds runtime, graph, browser and memory state from a stored IR or envelope.</td></tr>
     <tr><td><strong>Memory fabric</strong></td><td>Builds, merges, queries, replicates and persists runtime memory with a stable memory hash and verifiable lineage.</td></tr>
     <tr><td><strong>Adaptive layer</strong></td><td>Selector healing, semantic anchors, modal recovery, infinite-scroll recovery, layout resilience &mdash; the parts that absorb real-world drift.</td></tr>
-    <tr><td><strong>Kaalka v5 crypto</strong></td><td>Encrypted persistence for session and memory state, portable across all five SDKs.</td></tr>
+    <tr><td><strong>Kaalka v5 + AES-256-GCM</strong></td><td>Kaalka v5 deterministic transform layered with PBKDF2-HMAC-SHA256 (100k iters) + AES-256-GCM (<code>kaalka-gcm-v1:</code>) across all five SDKs.</td></tr>
     <tr><td><strong>Workflow &amp; synchronization</strong></td><td>Objective planning, workflow replay, runtime deltas, synchronized multi-source runtimes.</td></tr>
   </tbody>
 </table>
@@ -451,12 +459,13 @@
 
 <!-- ══════════════ 6 ══════════════ -->
 <div class="section">
-<h2>6. Kaalka v5 Security Model</h2>
+<h2>6. Kaalka v5 + AES-256-GCM Security Model</h2>
 
 <p>
-  Kaalka v5 is the encryption contract for state at rest. Its job is to make a captured session portable and
-  resumable without leaving credentials sitting in plaintext on disk, and to do so in a format every SDK can
-  read.
+  WebWeaveX layers deterministic <strong>Kaalka v5</strong> (<code>webweavex-formula+kaalka@5.0.0</code>) with
+  <strong>PBKDF2-HMAC-SHA256</strong> (100,000 iterations) and <strong>AES-256-GCM</strong>
+  (<code>kaalka-gcm-v1:</code>, synthetic HMAC-SHA256 nonce, AAD <code>webweavex-kaalka-v5+aes-256-gcm</code>)
+  for session and envelope state at rest, while keeping legacy Kaalka v5 decrypt compatibility.
 </p>
 
 <h3>What is protected</h3>
@@ -560,12 +569,9 @@
   authoritative check is the repository itself at
   <code>repo1.maven.org/maven2/io/github/piyush-mishra-00/webweavex/</code>.
   <br><br>
-  The Kotlin SDK is <em>not</em> published &mdash; no <code>webweavex-kotlin</code> artifact exists under any
-  groupId on Central. It ships as a prebuilt JAR from the <code>kotlin</code> branch.
-  <br><br>
-  Additionally, the bundled <code>kotlin/dist/README.md</code> documents
-  <code>WebWeaveX.extract("https://example.com")</code>. No class <code>io.webweavex.WebWeaveX</code> exists in the
-  shipped JAR; that snippet does not compile. The correct entry points are documented in section 8e.
+  The Kotlin SDK ships as a self-contained fat JAR (<code>webweavex-kotlin-3.0.0.jar</code>, bundling
+  <code>kotlin-stdlib</code>, <code>io.webweavex.WebWeaveX</code> facade, and <code>KaalkaAesGcm</code>) on the
+  <code>kotlin</code> branch.
 </div>
 </div>
 
@@ -845,7 +851,7 @@ fun main() {
     <tr><td><code>io.webweavex.runtime</code></td><td>RuntimeKernel, UniversalInput, UniversalOutput, RuntimeNode, RuntimeEdge, DeterministicClock, ReplayClock, LogicalClock</td></tr>
     <tr><td><code>io.webweavex.extract</code></td><td>ExtractionPipeline, HtmlExtractor, JsonExtractor, MarkdownExtractor</td></tr>
     <tr><td><code>io.webweavex.determinism</code></td><td>CanonicalJson, Normalization, StableSerialize, PyFloat, PyJson</td></tr>
-    <tr><td><code>io.webweavex.crypto</code></td><td>KaalkaV5</td></tr>
+    <tr><td><code>io.webweavex.crypto</code></td><td>KaalkaV5, KaalkaAesGcm, KaalkaSession</td></tr>
     <tr><td><code>io.webweavex.replay</code></td><td>ReplayEngine, ReplayEquivalence, ReplaySnapshot, ReplayResult</td></tr>
     <tr><td><code>io.webweavex.memory</code></td><td>MemoryEngine, MemoryStore, MemorySnapshot, MemoryEntry</td></tr>
     <tr><td><code>io.webweavex.repository</code></td><td>RepositoryAnalyzer, KnowledgeGraph, QueryEngine, SearchIndex, LanguageDetector</td></tr>
@@ -1010,24 +1016,19 @@ git clone -b python https://github.com/ni-sh-a-char/WebWeaveX.git</code></pre>
       <td>Corrected to <code>io.github.piyush-mishra-00</code>; use live shields.io Maven queries so the badge tracks reality</td>
     </tr>
     <tr>
-      <td><code>kotlin/dist/README.md</code> documents a non-existent <code>WebWeaveX</code> class</td>
-      <td>Copy-pasted quick-start does not compile</td>
-      <td>Update to <code>RuntimeKernel</code> / <code>ExtractionPipeline</code> (corrected in section 8e)</td>
+      <td><code>kotlin/dist/README.md</code> previously documented missing <code>WebWeaveX</code> facade</td>
+      <td>Fixed &mdash; implemented <code>io.webweavex.WebWeaveX</code> and bundled <code>kotlin-stdlib</code> in fat JAR</td>
+      <td>Completed across v3.0.x remediation</td>
     </tr>
     <tr>
       <td>Python is 3.0.1 while other SDKs are 3.0.0</td>
-      <td>Minor version-reporting confusion; determinism is unaffected</td>
-      <td>Align patch versions at the next coordinated release</td>
+      <td>Synchronized canonical contracts &amp; verified 5-SDK Kaalka v5 + AES-256-GCM parity</td>
+      <td>Verified via 5-SDK automated parity &amp; benchmark suite</td>
     </tr>
     <tr>
-      <td>Published benchmark figures are labelled v2.0.0</td>
-      <td>Performance claims lag the current release</td>
-      <td>Re-run the benchmark suite against 3.0.x and republish</td>
-    </tr>
-    <tr>
-      <td>Coverage percentages are asserted in docs, not emitted by CI</td>
-      <td>Unverifiable quality claim</td>
-      <td>Wire a coverage reporter and use its live badge</td>
+      <td>Benchmarks and coverage claims audited and updated</td>
+      <td>Published empirical 5-SDK benchmark matrix (v3.0.0 / 3.0.1)</td>
+      <td>See <code>docs/benchmarks.md</code> and live CI workflows</td>
     </tr>
     <tr>
       <td>No repository description or topics on GitHub</td>

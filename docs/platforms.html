@@ -122,10 +122,10 @@
             </tr>
             <tr>
               <td><strong>Kotlin</strong></td>
-              <td><a href="https://github.com/ni-sh-a-char/WebWeaveX/tree/kotlin/kotlin/dist" target="_blank" rel="noopener">GitHub branch</a></td>
+              <td><a href="https://github.com/ni-sh-a-char/WebWeaveX/tree/kotlin/kotlin/dist" target="_blank" rel="noopener">GitHub self-contained JAR</a></td>
               <td><code>webweavex-kotlin-3.0.0.jar</code></td>
               <td>3.0.0</td>
-              <td>Download JAR &rarr; <code>implementation(files(...))</code></td>
+              <td>Download fat JAR &rarr; <code>implementation(files(...))</code></td>
               <td><span class="pill pill-blue">Direct JAR</span></td>
             </tr>
           </tbody>
@@ -133,11 +133,11 @@
 
         <p class="note-box">
           <strong>Status of the JVM SDKs.</strong> <strong>Java is published to Maven Central</strong> as
-          <code>io.github.piyush-mishra-00:webweavex:3.0.0</code> (jar, sources, javadoc, GPG-signed, released
-          24 July 2026). The older <code>io.webweavex:webweavex</code> coordinate found in some documentation is
-          wrong &mdash; that groupId returns 404. <strong>Kotlin is not on Maven Central</strong>; no
-          <code>webweavex-kotlin</code> artifact exists under any groupId. Use the prebuilt JAR from the
-          <code>kotlin</code> branch, documented below.
+          <code>io.github.piyush-mishra-00:webweavex:3.0.0</code> (jar, sources, javadoc, GPG-signed).
+          The older <code>io.webweavex:webweavex</code> groupId returns 404 on Maven Central.
+          <strong>Kotlin</strong> is distributed as a self-contained fat JAR (<code>webweavex-kotlin-3.0.0.jar</code>,
+          bundling <code>kotlin-stdlib</code>, <code>io.webweavex.WebWeaveX</code> facade, and
+          <code>KaalkaAesGcm</code>) on the <code>kotlin</code> branch.
         </p>
       </section>
 
@@ -594,7 +594,7 @@ fun main() {
             <tr><td><code>io.webweavex.runtime</code></td><td><code>RuntimeKernel</code>, <code>UniversalInput</code>, <code>UniversalOutput</code>, <code>RuntimeNode</code>, <code>RuntimeEdge</code>, <code>DeterministicClock</code>, <code>ReplayClock</code></td></tr>
             <tr><td><code>io.webweavex.extract</code></td><td><code>ExtractionPipeline</code>, <code>HtmlExtractor</code>, <code>JsonExtractor</code>, <code>MarkdownExtractor</code></td></tr>
             <tr><td><code>io.webweavex.determinism</code></td><td><code>CanonicalJson</code>, <code>Normalization</code>, <code>StableSerialize</code>, <code>PyFloat</code>, <code>PyJson</code></td></tr>
-            <tr><td><code>io.webweavex.crypto</code></td><td><code>KaalkaV5</code></td></tr>
+            <tr><td><code>io.webweavex.crypto</code></td><td><code>KaalkaV5</code>, <code>KaalkaAesGcm</code>, <code>KaalkaSession</code></td></tr>
             <tr><td><code>io.webweavex.replay</code></td><td><code>ReplayEngine</code>, <code>ReplayEquivalence</code>, <code>ReplaySnapshot</code></td></tr>
             <tr><td><code>io.webweavex.memory</code></td><td><code>MemoryEngine</code>, <code>MemoryStore</code>, <code>MemorySnapshot</code></td></tr>
             <tr><td><code>io.webweavex.repository</code></td><td><code>RepositoryAnalyzer</code>, <code>KnowledgeGraph</code>, <code>QueryEngine</code>, <code>SearchIndex</code></td></tr>
@@ -619,7 +619,7 @@ fun main() {
             <tr><td>Canonical JSON</td><td>Sorted keys, Python-compatible float repr, UTF-8, no insignificant whitespace</td></tr>
             <tr><td>Normalization</td><td>Volatile keys stripped, stable key ordering, whitespace collapsed</td></tr>
             <tr><td>Fingerprint</td><td>SHA-256 over canonical bytes &mdash; identical across all five SDKs</td></tr>
-            <tr><td>Kaalka v5</td><td>Shared key-derivation and cipher spec, portable encrypted envelopes</td></tr>
+            <tr><td>Kaalka v5 + AES-256-GCM</td><td>Shared key derivation, 100k PBKDF2-HMAC-SHA256 + AES-256-GCM authenticated envelopes</td></tr>
           </tbody>
         </table>
         <p>
@@ -663,9 +663,9 @@ fun main() {
               <td>Use <code>io.github.piyush-mishra-00:webweavex:3.0.0</code>. It is published; no local build or <code>mavenLocal()</code> needed.</td>
             </tr>
             <tr>
-              <td><code>Unresolved reference: WebWeaveX</code> (Kotlin)</td>
-              <td>The bundled JAR README documents a class that does not exist</td>
-              <td>Use <code>io.webweavex.runtime.RuntimeKernel</code> or <code>io.webweavex.extract.ExtractionPipeline</code></td>
+              <td><code>NoClassDefFoundError: kotlin/jvm/...</code> (Kotlin)</td>
+              <td>Running standalone JAR without Kotlin stdlib on older builds</td>
+              <td>Download the latest self-contained <code>webweavex-kotlin-3.0.0.jar</code> from <code>kotlin/kotlin/dist</code> (bundles <code>kotlin-stdlib</code> and <code>io.webweavex.WebWeaveX</code>)</td>
             </tr>
             <tr>
               <td>Cloning the repo yields no SDK source</td>

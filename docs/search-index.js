@@ -24,16 +24,16 @@ window.SEARCH_INDEX = [
     excerpt: "dart pub add webweavex — pure Dart with a BeautifulSoup-parity HTML engine."
   },
   {
-    title: "Java — build from source",
-    keywords: "java maven pom gradle mavenlocal io.github.piyush-mishra-00 spring boot jvm",
+    title: "Java — io.github.piyush-mishra-00:webweavex:3.0.0",
+    keywords: "java maven central pom gradle io.github.piyush-mishra-00 spring boot jvm",
     url: "platforms.html#java",
-    excerpt: "Not on Maven Central — build with mvn clean install from the java branch."
+    excerpt: "Published on Maven Central (io.github.piyush-mishra-00:webweavex:3.0.0) and buildable from the java branch."
   },
   {
-    title: "Kotlin — prebuilt JAR",
-    keywords: "kotlin jar gradle android kmp runtimekernel extractionpipeline dist download",
+    title: "Kotlin — self-contained JAR",
+    keywords: "kotlin jar gradle android kmp runtimekernel webweavex extractionpipeline dist download",
     url: "platforms.html#kotlin",
-    excerpt: "Download webweavex-kotlin-3.0.0.jar from the kotlin branch and add it with implementation(files(...))."
+    excerpt: "Download self-contained webweavex-kotlin-3.0.0.jar (with WebWeaveX.extract & kotlin-stdlib bundled) from the kotlin branch."
   },
   {
     title: "Overview",

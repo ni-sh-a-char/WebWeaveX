@@ -206,11 +206,11 @@ WebWeaveX is built around 9 foundational engineering pillars:
 
 ## 6. Cross-Language SDK Ecosystem
 
-WebWeaveX provides native, production-grade SDKs for 5 major programming languages (all maintained at version **v3.0.0**). Every SDK implements the exact same canonical pipeline spec without inter-process bridges or subprocess hacks.
+WebWeaveX provides native, production-grade SDKs for 5 major programming languages (**v3.0.1** Python / **v3.0.0** JS, Dart, Java, Kotlin). Every SDK implements the exact same canonical pipeline spec without inter-process bridges or subprocess hacks.
 
 | Language | Package Manager | Installation | SDK Version | Status | Primary Use Case | Repository Branch |
 |:---|:---|:---|:---|:---|:---|:---|
-| **Python** | PyPI | `pip install webweavex` | `v3.0.0` | **Stable** | Enterprise Python, PyPI services, AI Notebooks, Data Engineering | [`python`](https://github.com/ni-sh-a-char/WebWeaveX/tree/python) |
+| **Python** | PyPI | `pip install webweavex` | `v3.0.1` | **Stable** | Enterprise Python, PyPI services, AI Notebooks, Data Engineering | [`python`](https://github.com/ni-sh-a-char/WebWeaveX/tree/python) |
 | **JavaScript / TypeScript** | npm | `npm install webweavex` | `v3.0.0` | **Stable** | Node.js, Playwright, Browser AI agents, Full-Stack JS/TS apps | [`javascript`](https://github.com/ni-sh-a-char/WebWeaveX/tree/javascript) |
 | **Dart** | pub.dev | `dart pub add webweavex` | `v3.0.0` | **Stable** | Flutter apps, Mobile agents, Dart backend services | [`dart`](https://github.com/ni-sh-a-char/WebWeaveX/tree/dart) |
 | **Java** | Maven Central | `io.github.piyush-mishra-00:webweavex:3.0.0` | `v3.0.0` | **Stable** | Enterprise Java systems, Spring Boot services, Android automation | [`java`](https://github.com/ni-sh-a-char/WebWeaveX/tree/java) |
@@ -341,17 +341,23 @@ implementation(files("libs/webweavex-kotlin-3.0.0.jar"))
 ```
 
 ```kotlin
+import io.webweavex.WebWeaveX
+import io.webweavex.crypto.KaalkaAesGcm
 import io.webweavex.runtime.RuntimeKernel
 import io.webweavex.runtime.UniversalInput
 import io.webweavex.fingerprint.Fingerprint
 
 fun main() {
-    val kernel = RuntimeKernel()
+    val extracted = WebWeaveX.extract("https://example.com")
+    println("Pipeline Hash: ${extracted.fingerprint}")
+
+    val kernel = RuntimeKernel.create()
     val input  = UniversalInput("https://example.com")
     val output = kernel.extract(input)
+    println("Version: ${output.version}, Fingerprint: ${Fingerprint.compute(input.toMap())}")
 
-    println("Version:     ${kernel.version}")
-    println("Fingerprint: ${Fingerprint.compute(input.toMap())}")
+    val sealed = KaalkaAesGcm.seal("session-state", "secret-key")
+    println("Unsealed: ${KaalkaAesGcm.unseal(sealed, "secret-key")}")
 }
 ```
 </details>

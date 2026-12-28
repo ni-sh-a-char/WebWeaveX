@@ -4,7 +4,7 @@
 
 ```python
 import webweavex
-webweavex.__version__  # "2.0.0"
+webweavex.__version__  # "3.0.1"
 ```
 
 ## Recommended ingress
@@ -24,8 +24,9 @@ from webweavex import UniversalInput, run_canonical_pipeline
 | `run_canonical_pipeline(inp)` | Single canonical path |
 | `compute_global_runtime_fingerprint(payload)` | Cross-run stable digest |
 | `validate_replay_equivalence(a, b)` | Graph + fingerprint parity |
-| `encrypt_value` / `decrypt_value` | Kaalka field crypto |
-| `save_encrypted_session` / `load_encrypted_session` | Session blobs |
+| `encrypt_value` / `decrypt_value` | Kaalka v5 deterministic transform |
+| `seal_kaalka_aes_gcm` / `unseal_kaalka_aes_gcm` | PBKDF2-HMAC-SHA256 + AES-256-GCM envelope |
+| `save_encrypted_session` / `load_encrypted_session` | Session blobs (`kaalka+aes-256-gcm`) |
 
 ## Optional
 

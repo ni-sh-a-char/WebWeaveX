@@ -1,21 +1,21 @@
-# WebWeaveX — Cross-Language SDK Selection Guide (v3.0.0)
+# WebWeaveX — Cross-Language SDK Selection Guide
 
-WebWeaveX treats every supported SDK as a production-grade, first-class implementation. Every language SDK implements the canonical runtime pipeline spec without relying on inter-process subprocess bridges.
+WebWeaveX implements the canonical runtime pipeline, Kaalka v5 (`webweavex-formula+kaalka@5.0.0`), and PBKDF2-HMAC-SHA256 + AES-256-GCM (`kaalka+aes-256-gcm`) natively per language without subprocess bridges.
 
 ---
 
-## SDK Comparison Matrix (v3.0.0)
+## Verified SDK Availability Matrix
 
-| SDK Language | Package Manager | Installation Command | Latest Version | Ecosystem Branch | Supported Surfaces | Primary Audience |
-|:---|:---|:---|:---|:---|:---|:---|
-| **Python** | PyPI | `pip install webweavex` | `v3.0.0` | [`python`](https://github.com/ni-sh-a-char/WebWeaveX/tree/python) | Web, Native, Repo, Connectors | AI Notebooks, Enterprise Python, PyPI microservices |
-| **JavaScript / TypeScript** | npm | `npm install webweavex` | `v3.0.0` | [`javascript`](https://github.com/ni-sh-a-char/WebWeaveX/tree/javascript) | Web, Browser AI, Node.js | Node.js services, Browser automation, Playwright agents |
-| **Dart** | pub.dev | `dart pub add webweavex` | `v3.0.0` | [`dart`](https://github.com/ni-sh-a-char/WebWeaveX/tree/dart) | Web, Flutter, Mobile | Flutter mobile apps, Dart backend microservices |
-| **Java** | Maven Central | `implementation 'io.webweavex:webweavex:3.0.0'` | `v3.0.0` | [`java`](https://github.com/ni-sh-a-char/WebWeaveX/tree/java) | Enterprise Web, API Connectors | Spring Boot services, Enterprise JVM infrastructure |
-| **Kotlin** | Maven Central | `implementation 'io.webweavex:webweavex-kotlin:3.0.0'` | `v3.0.0` | [`kotlin`](https://github.com/ni-sh-a-char/WebWeaveX/tree/kotlin) | Android, KMP, Coroutines | Native Android AI agents, Kotlin Multiplatform apps |
+| SDK Language | Distribution | Installation / Coordinates | Latest Version | Ecosystem Branch | Primary Surfaces |
+|:---|:---|:---|:---|:---|:---|
+| **Python** | PyPI | `pip install webweavex` | `v3.0.1` | [`python`](https://github.com/ni-sh-a-char/WebWeaveX/tree/python) | Web, Native, Repo, Connectors |
+| **JavaScript / TypeScript** | npm | `npm install webweavex` | `v3.0.0` | [`javascript`](https://github.com/ni-sh-a-char/WebWeaveX/tree/javascript) | Web, Browser AI, Node.js |
+| **Dart / Flutter** | pub.dev | `dart pub add webweavex` | `v3.0.0` | [`dart`](https://github.com/ni-sh-a-char/WebWeaveX/tree/dart) | Web, Flutter, Mobile |
+| **Java** | Maven Central | `io.github.piyush-mishra-00:webweavex:3.0.0` | `v3.0.0` | [`java`](https://github.com/ni-sh-a-char/WebWeaveX/tree/java) | Enterprise Web, JVM Services |
+| **Kotlin** | GitHub Self-Contained JAR | `implementation(files("webweavex-kotlin-3.0.0.jar"))` (`io.github.piyush-mishra-00:webweavex-kotlin:3.0.0` for Gradle/Maven) | `v3.0.0` | [`kotlin`](https://github.com/ni-sh-a-char/WebWeaveX/tree/kotlin) | Android, KMP, JVM |
 
 ---
 
 ## Parity Guarantee
 
-All 5 SDKs pass the **Kaalka v5 Cross-Language Verification Test Suite**. A JSON payload serialized in Python will compute the exact same `pipeline_hash` and `dom_hash` when loaded into JavaScript, Dart, Java, or Kotlin.
+All 5 SDKs pass 5-way byte-exact parity for canonical JSON serialization, SHA-256 deterministic hashing, Kaalka v5 transform (`webweavex-formula+kaalka@5.0.0`), and PBKDF2-HMAC-SHA256 (100,000 iterations) + AES-256-GCM authenticated session envelopes (`kaalka-gcm-v1:`).

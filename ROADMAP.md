@@ -4,7 +4,7 @@
 
 ## Released Milestones
 
-- [x] **v3.0.0 Multi-SDK Release:** Python (PyPI), JavaScript (npm), Dart (pub.dev), Java (Maven), and Kotlin (Maven) native implementations with Kaalka v5 cross-language parity contract.
+- [x] **v3.0.0 / v3.0.1 Multi-SDK Release:** Python 3.0.1 (PyPI), JavaScript 3.0.0 (npm), Dart 3.0.0 (pub.dev), Java 3.0.0 (`io.github.piyush-mishra-00:webweavex`), and Kotlin 3.0.0 (self-contained fat JAR) with Kaalka v5 + PBKDF2-HMAC-SHA256 + AES-256-GCM 5-SDK parity.
 - [x] **Ecosystem Portal:** Launched interactive GitHub Pages documentation portal with live fuzzy search, dark mode, and SDK selector.
 - [x] **AI Agent Integration:** Standardized Intermediate Representation (IR) graphs and system prompt recipes.
 
