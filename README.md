@@ -61,7 +61,7 @@
   <a href="https://www.npmjs.com/package/webweavex"><img src="https://img.shields.io/npm/v/webweavex?style=flat-square&logo=nodedotjs&label=JS%2FTS%20(npm)&color=cb3837" alt="npm package"/></a>
   <a href="https://pub.dev/packages/webweavex"><img src="https://img.shields.io/pub/v/webweavex?style=flat-square&logo=dart&label=Dart%20(pub.dev)&color=0175C2" alt="Dart pub.dev"/></a>
   <a href="https://central.sonatype.com/artifact/io.github.piyush-mishra-00/webweavex"><img src="https://img.shields.io/maven-central/v/io.github.piyush-mishra-00/webweavex?style=flat-square&logo=openjdk&label=Java%20(Maven%20Central)&color=007396" alt="Java Maven Central"/></a>
-  <a href="https://github.com/ni-sh-a-char/WebWeaveX/tree/kotlin/kotlin/dist"><img src="https://img.shields.io/badge/Kotlin-v3.0.0%20(direct%20JAR)-7F52FF?style=flat-square&logo=kotlin" alt="Kotlin JAR"/></a>
+  <a href="https://github.com/ni-sh-a-char/WebWeaveX/tree/kotlin/kotlin/dist"><img src="https://img.shields.io/badge/Kotlin-v3.1.0%20(direct%20JAR)-7F52FF?style=flat-square&logo=kotlin" alt="Kotlin JAR"/></a>
 </p>
 
 <p align="center">
@@ -123,7 +123,7 @@ Unlike traditional HTML scrapers, string diffing engines, or brittle browser aut
 - 🔐 **Authorized Session Continuation:** Resumes authenticated user sessions seamlessly when user-authorized credentials or session tokens are provided.
 - ⚡ **Deterministic Equivalence:** Identical inputs across any supported language yield exact bit-for-bit graph hashes and normalized fingerprints.
 - 🔄 **Replay & Bounded Reconstruction:** Rebuilds runtime state and topology from deterministic Intermediate Representation (IR).
-- 🧩 **Multi-SDK Parity:** Native SDKs for **Python**, **JavaScript / TypeScript**, **Dart**, **Java**, and **Kotlin** (all at version **v3.0.0**).
+- 🧩 **Multi-SDK Parity:** Native SDKs for **Python**, **JavaScript / TypeScript**, **Dart**, **Java**, and **Kotlin** (all at version **v3.1.0**).
 
 ---
 
@@ -206,15 +206,15 @@ WebWeaveX is built around 9 foundational engineering pillars:
 
 ## 6. Cross-Language SDK Ecosystem
 
-WebWeaveX provides native, production-grade SDKs for 5 major programming languages (**v3.0.1** Python / **v3.0.0** JS, Dart, Java, Kotlin). Every SDK implements the exact same canonical pipeline spec without inter-process bridges or subprocess hacks.
+WebWeaveX provides native, production-grade SDKs for 5 major programming languages (all unified at **v3.1.0**). Every SDK implements the exact same canonical pipeline spec without inter-process bridges or subprocess hacks.
 
 | Language | Package Manager | Installation | SDK Version | Status | Primary Use Case | Repository Branch |
 |:---|:---|:---|:---|:---|:---|:---|
-| **Python** | PyPI | `pip install webweavex` | `v3.0.1` | **Stable** | Enterprise Python, PyPI services, AI Notebooks, Data Engineering | [`python`](https://github.com/ni-sh-a-char/WebWeaveX/tree/python) |
-| **JavaScript / TypeScript** | npm | `npm install webweavex` | `v3.0.0` | **Stable** | Node.js, Playwright, Browser AI agents, Full-Stack JS/TS apps | [`javascript`](https://github.com/ni-sh-a-char/WebWeaveX/tree/javascript) |
-| **Dart** | pub.dev | `dart pub add webweavex` | `v3.0.0` | **Stable** | Flutter apps, Mobile agents, Dart backend services | [`dart`](https://github.com/ni-sh-a-char/WebWeaveX/tree/dart) |
-| **Java** | Maven Central | `io.github.piyush-mishra-00:webweavex:3.0.0` | `v3.0.0` | **Stable** | Enterprise Java systems, Spring Boot services, Android automation | [`java`](https://github.com/ni-sh-a-char/WebWeaveX/tree/java) |
-| **Kotlin** | Direct JAR | `implementation(files("webweavex-kotlin-3.0.0.jar"))` | `v3.0.0` | **Direct JAR** | Native Android agents, Kotlin Multiplatform (KMP), Coroutine workflows | [`kotlin`](https://github.com/ni-sh-a-char/WebWeaveX/tree/kotlin) |
+| **Python** | PyPI | `pip install webweavex` | `v3.1.0` | **Stable** | Enterprise Python, PyPI services, AI Notebooks, Data Engineering | [`python`](https://github.com/ni-sh-a-char/WebWeaveX/tree/python) |
+| **JavaScript / TypeScript** | npm | `npm install webweavex` | `v3.1.0` | **Stable** | Node.js, Playwright, Browser AI agents, Full-Stack JS/TS apps | [`javascript`](https://github.com/ni-sh-a-char/WebWeaveX/tree/javascript) |
+| **Dart** | pub.dev | `dart pub add webweavex` | `v3.1.0` | **Stable** | Flutter apps, Mobile agents, Dart backend services | [`dart`](https://github.com/ni-sh-a-char/WebWeaveX/tree/dart) |
+| **Java** | Maven Central | `io.github.piyush-mishra-00:webweavex:3.1.0` | `v3.1.0` | **Stable** | Enterprise Java systems, Spring Boot services, Android automation | [`java`](https://github.com/ni-sh-a-char/WebWeaveX/tree/java) |
+| **Kotlin** | Direct JAR | `implementation(files("webweavex-kotlin-3.1.0.jar"))` | `v3.1.0` | **Direct JAR** | Native Android agents, Kotlin Multiplatform (KMP), Coroutine workflows | [`kotlin`](https://github.com/ni-sh-a-char/WebWeaveX/tree/kotlin) |
 
 ---
 
@@ -302,7 +302,7 @@ void main() async {
 
 ```groovy
 // Maven Central — note the groupId is io.github.piyush-mishra-00, NOT io.webweavex
-implementation 'io.github.piyush-mishra-00:webweavex:3.0.0'
+implementation 'io.github.piyush-mishra-00:webweavex:3.1.0'
 ```
 
 ```java
@@ -336,8 +336,8 @@ public class App {
 
 ```kotlin
 // Not on Maven Central — download the prebuilt JAR from the `kotlin` branch:
-//   kotlin/dist/webweavex-kotlin-3.0.0.jar
-implementation(files("libs/webweavex-kotlin-3.0.0.jar"))
+//   kotlin/dist/webweavex-kotlin-3.1.0.jar
+implementation(files("libs/webweavex-kotlin-3.1.0.jar"))
 ```
 
 ```kotlin
@@ -524,12 +524,12 @@ graph TB
         M[main branch - Ecosystem Portal & Parity Spec]
     end
 
-    subgraph Native Language SDKs (v3.0.0)
-        PY[python branch - PyPI webweavex v3.0.0]
-        JS[javascript branch - npm webweavex v3.0.0]
-        DT[dart branch - pub.dev webweavex v3.0.0]
-        JV[java branch - Maven Central io.github.piyush-mishra-00:webweavex:3.0.0]
-        KT[kotlin branch - direct JAR webweavex-kotlin-3.0.0.jar]
+    subgraph Native Language SDKs (v3.1.0)
+        PY[python branch - PyPI webweavex v3.1.0]
+        JS[javascript branch - npm webweavex v3.1.0]
+        DT[dart branch - pub.dev webweavex v3.1.0]
+        JV[java branch - Maven Central io.github.piyush-mishra-00:webweavex:3.1.0]
+        KT[kotlin branch - direct JAR webweavex-kotlin-3.1.0.jar]
     end
 
     M --> PY
@@ -589,9 +589,9 @@ Read our full [SECURITY.md](SECURITY.md) policy.
 
 ## 12. Performance Benchmarks
 
-All SDK implementations (v3.0.0) are benchmarked against high-throughput operational workloads:
+All SDK implementations (v3.1.0) are benchmarked against high-throughput operational workloads:
 
-| Metric | Python SDK (v3.0.0) | JavaScript SDK (v3.0.0) | Dart SDK (v3.0.0) | Java SDK (v3.0.0) | Kotlin SDK (v3.0.0) |
+| Metric | Python SDK (v3.1.0) | JavaScript SDK (v3.1.0) | Dart SDK (v3.1.0) | Java SDK (v3.1.0) | Kotlin SDK (v3.1.0) |
 |:---|:---|:---|:---|:---|:---|
 | **Graph Normalization Speed** | 1.2 ms | 0.8 ms | 0.9 ms | 0.6 ms | 0.7 ms |
 | **Kaalka Encrypt/Decrypt (10KB)** | 0.4 ms | 0.2 ms | 0.3 ms | 0.1 ms | 0.2 ms |
@@ -631,7 +631,7 @@ All SDK implementations (v3.0.0) are benchmarked against high-throughput operati
 
 ## 14. Ecosystem Roadmap
 
-- [x] **v3.0.0 Release:** Python (PyPI), JavaScript (npm), Dart (pub.dev), Java (Maven), and Kotlin (Maven) production implementations with Kaalka v5 contract.
+- [x] **v3.1.0 Release:** Python (PyPI), JavaScript (npm), Dart (pub.dev), Java (Maven), and Kotlin (Maven) production implementations with Kaalka v5 contract.
 - [x] **SDK Expansion:** Multi-branch native language SDK architecture verified.
 - [x] **Documentation Portal:** Launched interactive GitHub Pages portal with live search and dark mode.
 - [ ] **v3.1.0 (Upcoming):** Native Rust (`rust`) performance extraction worker & Go (`go`) sidecar agent.
@@ -666,7 +666,7 @@ If you use WebWeaveX in academic research, security audits, or commercial softwa
   publisher = {GitHub},
   journal = {GitHub repository},
   howpublished = {\url{https://github.com/ni-sh-a-char/WebWeaveX}},
-  version = {3.0.0}
+  version = {3.1.0}
 }
 ```
 

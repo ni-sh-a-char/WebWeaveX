@@ -8,11 +8,11 @@ WebWeaveX implements the canonical runtime pipeline, Kaalka v5 (`webweavex-formu
 
 | SDK Language | Distribution | Installation / Coordinates | Latest Version | Ecosystem Branch | Primary Surfaces |
 |:---|:---|:---|:---|:---|:---|
-| **Python** | PyPI | `pip install webweavex` | `v3.0.1` | [`python`](https://github.com/ni-sh-a-char/WebWeaveX/tree/python) | Web, Native, Repo, Connectors |
-| **JavaScript / TypeScript** | npm | `npm install webweavex` | `v3.0.0` | [`javascript`](https://github.com/ni-sh-a-char/WebWeaveX/tree/javascript) | Web, Browser AI, Node.js |
-| **Dart / Flutter** | pub.dev | `dart pub add webweavex` | `v3.0.0` | [`dart`](https://github.com/ni-sh-a-char/WebWeaveX/tree/dart) | Web, Flutter, Mobile |
-| **Java** | Maven Central | `io.github.piyush-mishra-00:webweavex:3.0.0` | `v3.0.0` | [`java`](https://github.com/ni-sh-a-char/WebWeaveX/tree/java) | Enterprise Web, JVM Services |
-| **Kotlin** | GitHub Self-Contained JAR | `implementation(files("webweavex-kotlin-3.0.0.jar"))` (`io.github.piyush-mishra-00:webweavex-kotlin:3.0.0` for Gradle/Maven) | `v3.0.0` | [`kotlin`](https://github.com/ni-sh-a-char/WebWeaveX/tree/kotlin) | Android, KMP, JVM |
+| **Python** | PyPI | `pip install webweavex` | `v3.1.0` | [`python`](https://github.com/ni-sh-a-char/WebWeaveX/tree/python) | Web, Native, Repo, Connectors |
+| **JavaScript / TypeScript** | npm | `npm install webweavex` | `v3.1.0` | [`javascript`](https://github.com/ni-sh-a-char/WebWeaveX/tree/javascript) | Web, Browser AI, Node.js |
+| **Dart / Flutter** | pub.dev | `dart pub add webweavex` | `v3.1.0` | [`dart`](https://github.com/ni-sh-a-char/WebWeaveX/tree/dart) | Web, Flutter, Mobile |
+| **Java** | Maven Central | `io.github.piyush-mishra-00:webweavex:3.1.0` | `v3.1.0` | [`java`](https://github.com/ni-sh-a-char/WebWeaveX/tree/java) | Enterprise Web, JVM Services |
+| **Kotlin** | GitHub Self-Contained JAR | `implementation(files("webweavex-kotlin-3.1.0.jar"))` (`io.github.piyush-mishra-00:webweavex-kotlin:3.1.0` for Gradle/Maven) | `v3.1.0` | [`kotlin`](https://github.com/ni-sh-a-char/WebWeaveX/tree/kotlin) | Android, KMP, JVM |
 
 ---
 

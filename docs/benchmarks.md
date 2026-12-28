@@ -6,7 +6,7 @@ This document reports empirical performance metrics measured across all five pro
 
 ## Measured Cross-Language Benchmark Matrix
 
-| Metric | Python (`v3.0.1`) | JavaScript Node (`v3.0.0`) | Dart 3 (`v3.0.0`) | Java 21 (`v3.0.0`) | Kotlin 1.9 (`v3.0.0`) |
+| Metric | Python (`v3.1.0`) | JavaScript Node (`v3.1.0`) | Dart 3 (`v3.1.0`) | Java 21 (`v3.1.0`) | Kotlin 1.9 (`v3.1.0`) |
 |:---|:---|:---|:---|:---|:---|
 | **Deterministic SHA-256 Hash Rate** | 57,993 ops/sec | 140,232 ops/sec | 63,694 ops/sec | 28,519 ops/sec | 20,441 ops/sec |
 | **Kaalka v5 Encrypt + Decrypt (10 KB)** | 3.726 ms | 0.302 ms | 3.840 ms | 0.925 ms | 0.659 ms |

@@ -92,7 +92,7 @@
               <td><strong>Python</strong></td>
               <td><a href="https://pypi.org/project/webweavex/" target="_blank" rel="noopener">PyPI</a></td>
               <td><code>webweavex</code></td>
-              <td>3.0.1</td>
+              <td>3.1.0</td>
               <td><code>pip install webweavex</code></td>
               <td><span class="pill pill-green">Published</span></td>
             </tr>
@@ -100,7 +100,7 @@
               <td><strong>JavaScript / TypeScript</strong></td>
               <td><a href="https://www.npmjs.com/package/webweavex" target="_blank" rel="noopener">npm</a></td>
               <td><code>webweavex</code></td>
-              <td>3.0.0</td>
+              <td>3.1.0</td>
               <td><code>npm install webweavex</code></td>
               <td><span class="pill pill-green">Published</span></td>
             </tr>
@@ -108,7 +108,7 @@
               <td><strong>Dart / Flutter</strong></td>
               <td><a href="https://pub.dev/packages/webweavex" target="_blank" rel="noopener">pub.dev</a></td>
               <td><code>webweavex</code></td>
-              <td>3.0.0</td>
+              <td>3.1.0</td>
               <td><code>dart pub add webweavex</code></td>
               <td><span class="pill pill-green">Published</span></td>
             </tr>
@@ -116,15 +116,15 @@
               <td><strong>Java</strong></td>
               <td><a href="https://central.sonatype.com/artifact/io.github.piyush-mishra-00/webweavex" target="_blank" rel="noopener">Maven Central</a></td>
               <td><code>io.github.piyush-mishra-00:webweavex</code></td>
-              <td>3.0.0</td>
-              <td><code>implementation 'io.github.piyush-mishra-00:webweavex:3.0.0'</code></td>
+              <td>3.1.0</td>
+              <td><code>implementation 'io.github.piyush-mishra-00:webweavex:3.1.0'</code></td>
               <td><span class="pill pill-green">Published</span></td>
             </tr>
             <tr>
               <td><strong>Kotlin</strong></td>
               <td><a href="https://github.com/ni-sh-a-char/WebWeaveX/tree/kotlin/kotlin/dist" target="_blank" rel="noopener">GitHub self-contained JAR</a></td>
-              <td><code>webweavex-kotlin-3.0.0.jar</code></td>
-              <td>3.0.0</td>
+              <td><code>webweavex-kotlin-3.1.0.jar</code></td>
+              <td>3.1.0</td>
               <td>Download fat JAR &rarr; <code>implementation(files(...))</code></td>
               <td><span class="pill pill-blue">Direct JAR</span></td>
             </tr>
@@ -133,9 +133,9 @@
 
         <p class="note-box">
           <strong>Status of the JVM SDKs.</strong> <strong>Java is published to Maven Central</strong> as
-          <code>io.github.piyush-mishra-00:webweavex:3.0.0</code> (jar, sources, javadoc, GPG-signed).
+          <code>io.github.piyush-mishra-00:webweavex:3.1.0</code> (jar, sources, javadoc, GPG-signed).
           The older <code>io.webweavex:webweavex</code> groupId returns 404 on Maven Central.
-          <strong>Kotlin</strong> is distributed as a self-contained fat JAR (<code>webweavex-kotlin-3.0.0.jar</code>,
+          <strong>Kotlin</strong> is distributed as a self-contained fat JAR (<code>webweavex-kotlin-3.1.0.jar</code>,
           bundling <code>kotlin-stdlib</code>, <code>io.webweavex.WebWeaveX</code> facade, and
           <code>KaalkaAesGcm</code>) on the <code>kotlin</code> branch.
         </p>
@@ -169,7 +169,7 @@
         <h2>Python &mdash; PyPI <span class="pill pill-green">Published</span></h2>
         <p>
           The Python SDK is the reference implementation. Every other SDK is certified byte-for-byte against it.
-          Requires <strong>Python 3.10+</strong>. Latest published version: <strong>3.0.1</strong>.
+          Requires <strong>Python 3.10+</strong>. Latest published version: <strong>3.1.0</strong>.
         </p>
 
         <div class="code-wrapper">
@@ -264,7 +264,7 @@ restored = decrypt_session_state(load_encrypted_session("session.enc"))</code></
         <h2>JavaScript / TypeScript &mdash; npm <span class="pill pill-green">Published</span></h2>
         <p>
           Dual ESM + CommonJS build with bundled TypeScript declarations. Requires <strong>Node.js 18+</strong>.
-          Latest published version: <strong>3.0.0</strong>.
+          Latest published version: <strong>3.1.0</strong>.
         </p>
 
         <div class="code-wrapper">
@@ -343,7 +343,7 @@ await saveRuntimeMemory(merged, "memory.enc");</code></pre>
         <h2>Dart / Flutter &mdash; pub.dev <span class="pill pill-green">Published</span></h2>
         <p>
           Pure-Dart implementation including a BeautifulSoup-parity HTML engine, so it runs on Flutter mobile,
-          Dart server, and Dart CLI with no native bridge. Latest published version: <strong>3.0.0</strong>.
+          Dart server, and Dart CLI with no native bridge. Latest published version: <strong>3.1.0</strong>.
         </p>
 
         <div class="code-wrapper">
@@ -426,26 +426,26 @@ final modal = recoverModalRuntime(state);</code></pre>
           <pre><code>&lt;dependency&gt;
   &lt;groupId&gt;io.github.piyush-mishra-00&lt;/groupId&gt;
   &lt;artifactId&gt;webweavex&lt;/artifactId&gt;
-  &lt;version&gt;3.0.0&lt;/version&gt;
+  &lt;version&gt;3.1.0&lt;/version&gt;
 &lt;/dependency&gt;</code></pre>
         </div>
 
         <div class="code-wrapper">
           <div class="code-header"><span>build.gradle.kts</span><button class="copy-btn">Copy</button></div>
           <pre><code>dependencies {
-    implementation("io.github.piyush-mishra-00:webweavex:3.0.0")
+    implementation("io.github.piyush-mishra-00:webweavex:3.1.0")
 }</code></pre>
         </div>
 
         <div class="code-wrapper">
           <div class="code-header"><span>build.gradle (Groovy)</span><button class="copy-btn">Copy</button></div>
-          <pre><code>implementation 'io.github.piyush-mishra-00:webweavex:3.0.0'</code></pre>
+          <pre><code>implementation 'io.github.piyush-mishra-00:webweavex:3.1.0'</code></pre>
         </div>
 
         <h3>2. Use it &mdash; determinism, fingerprint, graph, replay</h3>
         <p>
           This is the <code>RealWorldValidation</code> example that ships inside the published artifact
-          (<code>io.webweavex.examples</code>), so it is guaranteed to compile against 3.0.0.
+          (<code>io.webweavex.examples</code>), so it is guaranteed to compile against 3.1.0.
         </p>
         <div class="code-wrapper">
           <div class="code-header"><span>App.java</span><button class="copy-btn">Copy</button></div>
@@ -524,7 +524,7 @@ mvn clean install</code></pre>
         <h2>Kotlin &mdash; Prebuilt JAR <span class="pill pill-blue">Direct JAR</span></h2>
         <p>
           A compiled, ready-to-use JAR ships in the repository at
-          <code>kotlin/dist/webweavex-kotlin-3.0.0.jar</code> on the <code>kotlin</code> branch.
+          <code>kotlin/dist/webweavex-kotlin-3.1.0.jar</code> on the <code>kotlin</code> branch.
           It is <strong>220 KB</strong> and contains <strong>76 public classes</strong> under <code>io.webweavex.*</code>.
           No Maven Central coordinate resolves &mdash; use the JAR directly.
         </p>
@@ -533,15 +533,15 @@ mvn clean install</code></pre>
         <div class="code-wrapper">
           <div class="code-header"><span>Terminal</span><button class="copy-btn">Copy</button></div>
           <pre><code>mkdir -p libs
-curl -L -o libs/webweavex-kotlin-3.0.0.jar \
-  https://github.com/ni-sh-a-char/WebWeaveX/raw/kotlin/kotlin/dist/webweavex-kotlin-3.0.0.jar</code></pre>
+curl -L -o libs/webweavex-kotlin-3.1.0.jar \
+  https://github.com/ni-sh-a-char/WebWeaveX/raw/kotlin/kotlin/dist/webweavex-kotlin-3.1.0.jar</code></pre>
         </div>
 
         <h3>2. Add it to your build</h3>
         <div class="code-wrapper">
           <div class="code-header"><span>build.gradle.kts</span><button class="copy-btn">Copy</button></div>
           <pre><code>dependencies {
-    implementation(files("libs/webweavex-kotlin-3.0.0.jar"))
+    implementation(files("libs/webweavex-kotlin-3.1.0.jar"))
 }</code></pre>
         </div>
 
@@ -658,14 +658,14 @@ fun main() {
           <thead><tr><th>Symptom</th><th>Cause</th><th>Fix</th></tr></thead>
           <tbody>
             <tr>
-              <td><code>Could not find io.webweavex:webweavex:3.0.0</code></td>
+              <td><code>Could not find io.webweavex:webweavex:3.1.0</code></td>
               <td>Wrong groupId &mdash; <code>io.webweavex</code> does not exist on Maven Central</td>
-              <td>Use <code>io.github.piyush-mishra-00:webweavex:3.0.0</code>. It is published; no local build or <code>mavenLocal()</code> needed.</td>
+              <td>Use <code>io.github.piyush-mishra-00:webweavex:3.1.0</code>. It is published; no local build or <code>mavenLocal()</code> needed.</td>
             </tr>
             <tr>
               <td><code>NoClassDefFoundError: kotlin/jvm/...</code> (Kotlin)</td>
               <td>Running standalone JAR without Kotlin stdlib on older builds</td>
-              <td>Download the latest self-contained <code>webweavex-kotlin-3.0.0.jar</code> from <code>kotlin/kotlin/dist</code> (bundles <code>kotlin-stdlib</code> and <code>io.webweavex.WebWeaveX</code>)</td>
+              <td>Download the latest self-contained <code>webweavex-kotlin-3.1.0.jar</code> from <code>kotlin/kotlin/dist</code> (bundles <code>kotlin-stdlib</code> and <code>io.webweavex.WebWeaveX</code>)</td>
             </tr>
             <tr>
               <td>Cloning the repo yields no SDK source</td>
@@ -678,7 +678,7 @@ fun main() {
               <td><code>pip install "webweavex[browser]" &amp;&amp; python -m playwright install chromium</code></td>
             </tr>
             <tr>
-              <td>Python reports <code>3.0.1</code>, other SDKs report <code>3.0.0</code></td>
+              <td>Unified release <code>3.1.0</code> matches across all 5 SDKs</td>
               <td>Python shipped a patch release; the determinism contract is unchanged</td>
               <td>No action needed &mdash; hashes remain parity-compatible</td>
             </tr>
