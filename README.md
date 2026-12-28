@@ -1,6 +1,8 @@
-﻿# WebWeaveX
+﻿# WebWeaveX (Early Architecture & Docusaurus Archive)
 
-WebWeaveX is a universal web intelligence engine that turns the public web into structured knowledge, LLM-ready documents, datasets, embeddings, and semantic knowledge graphs. It is designed to be the primary knowledge ingestion engine for the Anything AI OS and a production-grade platform for developers, AI companies, and enterprises.
+> **Archival Notice:** This `SDK` branch preserves the early monorepo architecture draft and Docusaurus site skeleton (`website/`). For the active production SDKs (`webweavex` v3.0.1 Python, v3.0.0 JavaScript/Dart/Java/Kotlin), visit the [`main`](https://github.com/ni-sh-a-char/WebWeaveX) branch and [live documentation portal](https://ni-sh-a-char.github.io/WebWeaveX/).
+
+WebWeaveX is a deterministic runtime cognition engine that turns the public web into structured knowledge, runtime graphs, encrypted sessions, and semantic knowledge graphs.
 
 ## Vision
 

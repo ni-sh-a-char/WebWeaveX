@@ -7,11 +7,11 @@ const darkCodeTheme = require('prism-react-renderer/themes/dracula');
 const config = {
   title: 'WebWeaveX',
   tagline: 'Universal Web Intelligence Engine',
-  url: 'https://piyush-mishra-00.github.io',
+  url: 'https://ni-sh-a-char.github.io',
   baseUrl: '/WebWeaveX/',
   onBrokenLinks: 'throw',
   onBrokenMarkdownLinks: 'warn',
-  organizationName: 'PIYUSH-MISHRA-00',
+  organizationName: 'ni-sh-a-char',
   projectName: 'WebWeaveX',
   presets: [
     [
@@ -38,7 +38,7 @@ const config = {
         items: [
           { to: '/docs/getting-started', label: 'Docs', position: 'left' },
           {
-            href: 'https://github.com/PIYUSH-MISHRA-00/WebWeaveX',
+            href: 'https://github.com/ni-sh-a-char/WebWeaveX',
             label: 'GitHub',
             position: 'right'
           }
