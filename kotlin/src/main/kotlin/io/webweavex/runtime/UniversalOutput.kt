@@ -6,5 +6,15 @@ data class UniversalOutput(
     val version: String = "3.0.0",
     val metadata: Map<String, Any> = emptyMap()
 ) {
+    val pipelineHash: String get() = fingerprint
+
+    @Suppress("UNCHECKED_CAST")
+    val nodes: List<Map<String, Any>>
+        get() = (data["nodes"] as? List<Map<String, Any>>) ?: emptyList()
+
+    @Suppress("UNCHECKED_CAST")
+    val edges: List<Map<String, Any>>
+        get() = (data["edges"] as? List<Map<String, Any>>) ?: emptyList()
+
     fun isValid(): Boolean = data.isNotEmpty() && fingerprint.isNotEmpty()
 }

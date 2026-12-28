@@ -2,9 +2,10 @@ plugins {
     kotlin("jvm") version "1.9.22"
     `java-library`
     `maven-publish`
+    jacoco
 }
 
-group = "io.webweavex"
+group = "io.github.piyush-mishra-00"
 version = "3.0.0"
 description = "Deterministic runtime cognition infrastructure for humans and AI agents"
 
@@ -16,7 +17,23 @@ dependencies {
 
 kotlin { jvmToolchain(17) }
 
-tasks.test { useJUnitPlatform() }
+tasks.test {
+    useJUnitPlatform()
+    finalizedBy(tasks.jacocoTestReport)
+}
+
+tasks.jacocoTestReport {
+    dependsOn(tasks.test)
+    reports {
+        csv.required.set(true)
+        html.required.set(true)
+    }
+}
+
+tasks.jar {
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+    from(configurations.runtimeClasspath.get().map { if (it.isDirectory) it else zipTree(it) })
+}
 
 publishing {
     publications {

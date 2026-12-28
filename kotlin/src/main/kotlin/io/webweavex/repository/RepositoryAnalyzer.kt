@@ -10,6 +10,9 @@ data class RepositoryAnalysis(
 
 object RepositoryAnalyzer {
     fun analyze(text: String, sourceUrl: String = ""): RepositoryAnalysis {
+        if (sourceUrl.isBlank() && text.isEmpty()) {
+            return RepositoryAnalysis(fingerprint = io.webweavex.fingerprint.Fingerprint.compute(mapOf("files" to emptyList<String>(), "deps" to emptyList<String>())))
+        }
         val files = Regex("[A-Za-z0-9_./-]+\\.(?:py|js|ts|dart|java|kt|go|rs)").
             findAll(text).map { it.value }.toSortedSet().toList()
         val extCounts = files.groupingBy { it.substringAfterLast(".") }.eachCount()

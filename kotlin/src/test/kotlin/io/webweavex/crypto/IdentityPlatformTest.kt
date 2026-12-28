@@ -36,7 +36,7 @@ class IdentityPlatformTest {
     fun `graph fingerprint uses Kaalka encryption`() {
         val graph = mapOf("nodes" to listOf(mapOf("id" to "n1")), "edges" to emptyList<Any>())
         val fp = Fingerprint.graphFingerprint(graph)
-        assertTrue(fp is ByteArray)
+        assertEquals(ByteArray::class, fp::class)
         assertTrue(fp.isNotEmpty())
         assertEquals(fp.contentHashCode(), Fingerprint.graphFingerprint(graph).contentHashCode())
     }

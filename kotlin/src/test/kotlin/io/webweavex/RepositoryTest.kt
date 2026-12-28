@@ -21,6 +21,8 @@ class RepositoryTest {
     @Test
     fun `repository analyzer produces summary`() {
         val text = "# My Project\n## Quick Start\npip install flask\nGET /api/users"
+        val analyzed = RepositoryAnalyzer.analyze(text)
+        assertTrue(analyzed.apiRoutes.contains("/api/users"))
         val result = RepositoryAnalyzerEngine.analyze(File("."))
         assertTrue(result.totalFiles >= 0)
         assertTrue(result.fingerprint.isNotEmpty())

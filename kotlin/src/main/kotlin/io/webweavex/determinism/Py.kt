@@ -33,9 +33,8 @@ object Py {
     @JvmStatic
     fun asMap(o: Any?): Map<String, Any?>? = if (o is Map<*, *>) o as Map<String, Any?> else null
 
-    @Suppress("UNCHECKED_CAST")
     @JvmStatic
-    fun asList(o: Any?): List<Any?>? = if (o is List<*>) o as List<Any?> else null
+    fun asList(o: Any?): List<Any?>? = if (o is List<*>) o else null
 
     /** `container.get(key, default)` where container may be null or non-dict. */
     @JvmStatic

@@ -43,10 +43,11 @@ object WorkflowEngine {
             val result = step.action(current)
             results[step.name] = result
             current = result
+            diagnostics.add("Executed ${step.name}")
         }
         
         val fp = Fingerprint.compute(results)
-        return WorkflowResult(results, current, fp, true, order)
+        return WorkflowResult(results, current, fp, true, order, diagnostics)
     }
     
     private fun hasCycle(adj: Map<String, List<String>>): Boolean {

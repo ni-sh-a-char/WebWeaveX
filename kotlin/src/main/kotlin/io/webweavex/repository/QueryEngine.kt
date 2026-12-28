@@ -24,7 +24,15 @@ object QueryEngine {
     fun searchWithIndex(query: String, index: SearchIndex, exact: Boolean = false): QueryResult {
         if (query.isBlank()) return QueryResult(emptyList(), 0, index.fingerprint, indexed = true)
         val indexedIds = index.search(query)
-        if (indexedIds.isNotEmpty()) return resolveFromIndex(index, indexedIds, query)
+        if (indexedIds.isNotEmpty()) {
+            val res = resolveFromIndex(index, indexedIds, query)
+            if (!exact) return res
+            val exactMatches = res.matches.filter { m ->
+                val data = m["data"] as? Map<*, *>
+                m["id"] == query || m["type"] == query || (data?.values?.any { it.toString() == query } == true)
+            }
+            return QueryResult(exactMatches, exactMatches.size, index.fingerprint, exactMatches.map { it["id"] as String }, res.scoring.filter { s -> exactMatches.any { it["id"] == s["id"] } }, true)
+        }
         return QueryResult(emptyList(), 0, index.fingerprint, indexed = true)
     }
 

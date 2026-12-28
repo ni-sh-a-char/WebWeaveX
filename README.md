@@ -123,7 +123,9 @@ repositories {
 }
 
 dependencies {
-    implementation("io.webweavex:webweavex-kotlin:3.0.0")
+    implementation("io.github.piyush-mishra-00:webweavex-kotlin:3.0.0")
+    // Or using the local self-contained JAR (includes kotlin-stdlib):
+    // implementation(files("kotlin/dist/webweavex-kotlin-3.0.0.jar"))
 }
 ```
 
@@ -135,7 +137,7 @@ repositories {
 }
 
 dependencies {
-    implementation 'io.webweavex:webweavex-kotlin:3.0.0'
+    implementation 'io.github.piyush-mishra-00:webweavex-kotlin:3.0.0'
 }
 ```
 
@@ -143,7 +145,7 @@ dependencies {
 
 ```xml
 <dependency>
-    <groupId>io.webweavex</groupId>
+    <groupId>io.github.piyush-mishra-00</groupId>
     <artifactId>webweavex-kotlin</artifactId>
     <version>3.0.0</version>
 </dependency>
@@ -279,14 +281,21 @@ val fp = Fingerprint.compute(data)
 println("Fingerprint: $fp")  // Always identical for same input
 ```
 
-### Kaalka encryption
+### Kaalka v5 & AES-256-GCM encryption
 
 ```kotlin
 import io.webweavex.crypto.KaalkaV5
+import io.webweavex.crypto.KaalkaAesGcm
+import io.webweavex.crypto.KaalkaSession
 
 val encrypted = KaalkaV5.encryptValue(mapOf("secret" to "data"), "my-key")
 val decrypted = KaalkaV5.decryptValue(encrypted["encrypted"] as String, "my-key")
 println("Decrypted: ${decrypted["decrypted"]}")
+
+// PBKDF2-HMAC-SHA256 (100k iterations) + AES-256-GCM authenticated session sealing
+val sealed = KaalkaSession.encryptSessionState(mapOf("user" to "agent-1"), "session-key")
+val restored = KaalkaSession.decryptSessionState(sealed, "session-key")
+println("Session: ${restored["session"]}")
 ```
 
 </details>
@@ -317,7 +326,8 @@ println("Decrypted: ${decrypted["decrypted"]}")
 | Fingerprinting | Yes | Yes | Yes | Yes | Yes |
 | Replay | Yes | Yes | Yes | Yes | Yes |
 | Determinism | Yes | Yes | Yes | Yes | Yes |
-| Kaalka v5 | Yes | Yes | Yes | Yes | N/A |
+| Kaalka v5 | Yes | Yes | Yes | Yes | Yes |
+| Kaalka + AES-256-GCM | Yes | Yes | Yes | Yes | Yes |
 
 | Metric | Result |
 |--------|--------|
@@ -362,7 +372,9 @@ Benchmark methodology: Kotlin 1.9.22, JVM 17, Gradle 7.6.5, Windows/Linux.
 | `ReplayEngine` | Snapshot creation and validation |
 | `Fingerprint` | SHA-256 deterministic hashing |
 | `StableSerialize` | Deterministic JSON serialization |
-| `KaalkaV5` | Deterministic encryption |
+| `KaalkaV5` | Deterministic Kaalka v5 encryption |
+| `KaalkaAesGcm` / `KaalkaSession` | PBKDF2-HMAC-SHA256 + AES-256-GCM authenticated sealing |
+| `WebWeaveX` | Top-level `extract()` facade and `VERSION` |
 | `ExtractionPipeline` | HTML/Markdown/JSON extraction |
 
 ---
@@ -408,7 +420,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.
 ## FAQ
 
 **What is Kaalka?**
-Kaalka is a deterministic cryptographic persistence substrate. `kaalka@5.0.0` provides byte-identical encrypted values across Python, JavaScript, Dart, and Kotlin.
+Kaalka is a deterministic cryptographic persistence substrate. `webweavex-formula+kaalka@5.0.0` paired with `PBKDF2-HMAC-SHA256` (100,000 iterations) and `AES-256-GCM` provides byte-identical encrypted values and authenticated session envelopes across Python, JavaScript, Dart, Java, and Kotlin.
 
 **Why deterministic?**
 Determinism enables audit, replay proofs, cross-run diffing, and agent continuity. Without it, operational systems cannot be trusted as engineering substrates.

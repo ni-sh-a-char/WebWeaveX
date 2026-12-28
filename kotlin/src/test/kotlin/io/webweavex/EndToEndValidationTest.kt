@@ -40,6 +40,8 @@ class EndToEndValidationTest {
     @Test
     fun `complete workflow_ repository analysis to knowledge graph`() {
         val text = "# My Project\n## Quick Start\npip install flask\nGET /api/users\nimport os"
+        val analyzed = RepositoryAnalyzer.analyze(text)
+        assertTrue(analyzed.dependencies.contains("os"))
         val summary = RepositoryAnalyzerEngine.analyze(java.io.File("."))
 
         // Step 1: Analyze repository
