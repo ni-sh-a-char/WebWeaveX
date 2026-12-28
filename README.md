@@ -9,10 +9,10 @@
 </p>
 
 <p align="center">
-  <a href="https://central.sonatype.com/artifact/io.webweavex/webweavex"><img src="https://img.shields.io/badge/Maven-3.0.0-007396?style=flat-square&logo=apachemaven&logoColor=white" alt="Maven Central"/></a>
+  <a href="https://central.sonatype.com/artifact/io.github.piyush-mishra-00/webweavex"><img src="https://img.shields.io/badge/Maven-3.0.0-007396?style=flat-square&logo=apachemaven&logoColor=white" alt="Maven Central"/></a>
   <img src="https://img.shields.io/badge/Java-17%2B-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java 17+"/>
-  <a href="../LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-2EA44F?style=flat-square" alt="Apache 2.0"/></a>
-  <img src="https://img.shields.io/badge/tests-109%20passing-22c55e?style=flat-square" alt="Tests passing"/>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-2EA44F?style=flat-square" alt="Apache 2.0"/></a>
+  <img src="https://img.shields.io/badge/tests-140%20passing-22c55e?style=flat-square" alt="Tests passing"/>
   <img src="https://img.shields.io/badge/build-passing-22c55e?style=flat-square" alt="Build passing"/>
   <img src="https://img.shields.io/badge/deterministic%20runtime-0ea5e9?style=flat-square" alt="Deterministic runtime"/>
   <img src="https://img.shields.io/badge/replay--safe-14b8a6?style=flat-square" alt="Replay-safe"/>
@@ -47,9 +47,9 @@
 
 Deterministic runtime cognition infrastructure for humans and AI agents. Java implementation targeting **byte-exact cross-language parity** with the Python (canonical), JavaScript, Dart, and Kotlin runtimes:
 
-``text
+```text
 Python  =  Java  =  JavaScript  =  Dart  =  Kotlin
-``
+```
 
 > **Status: production-ready.** The Java SDK implements the complete deterministic runtime foundation with byte-exact cross-language parity against canonical Python 3.0.0. All subsystems (determinism, Kaalka, graph, IR, replay, memory, execution, reconstruction) are implemented, tested, and parity-verified.
 
@@ -91,7 +91,7 @@ Python  =  Java  =  JavaScript  =  Dart  =  Kotlin
 
 > **WebWeaveX is to runtime state what Git is to source code: deterministic, replayable, reconstructable, and auditable.**
 
-**WebWeaveX** is **deterministic runtime cognition infrastructure** for **humans and AI agents** operating on authenticated software. It captures how systems actually run â€” browser DOM, sessions, Electron, native UI, workflows, connectors â€” and compiles **replay-safe runtime graphs** with **Kaalka-encrypted persistence** (`webweavex-formula+kaalka@5.0.0`).
+**WebWeaveX** is **deterministic runtime cognition infrastructure** for **humans and AI agents** operating on authenticated software. It captures how systems actually run — browser DOM, sessions, Electron, native UI, workflows, connectors — and compiles **replay-safe runtime graphs** with **Kaalka-encrypted persistence** (`webweavex-formula+kaalka@5.0.0`).
 
 This is **not** a scraping library or LLM wrapper. It is an **operational runtime substrate** for extraction, memory, execution, reconstruction, and replay equivalence.
 
@@ -116,7 +116,7 @@ WebWeaveX exists to deliver **deterministic runtime extraction** and **replay-sa
 
 ## Universal Runtime Extraction
 
-WebWeaveX is not merely a scraping library â€” it is a **runtime extraction and cognition substrate**. It transforms heterogeneous operational sources into deterministic runtime representations through one canonical pipeline.
+WebWeaveX is not merely a scraping library — it is a **runtime extraction and cognition substrate**. It transforms heterogeneous operational sources into deterministic runtime representations through one canonical pipeline.
 
 | Source | Runtime Representation |
 |--------|------------------------|
@@ -200,7 +200,7 @@ WebWeaveX only operates on **authorized authenticated runtimes** and data **you 
 |--------|----------|-----------------------------------|
 | **BeautifulSoup** | Fast static HTML parse | No live session, storage, or runtime graph |
 | **Selenium** | Browser automation | No unified IR, Kaalka fabric, or replay equivalence layer |
-| **Playwright** | Reliable browser control | Automation driver â€” not extraction + memory + reconstruction |
+| **Playwright** | Reliable browser control | Automation driver — not extraction + memory + reconstruction |
 | **Stateless crawlers** | Scale on public pages | Poor on authenticated operational systems |
 
 ---
@@ -243,7 +243,7 @@ WebWeaveX does not replace these systems. It provides deterministic runtime infr
 | **Universal IR** | Unified runtime IR compilation |
 | **Graph fingerprinting** | Deterministic graph identity |
 | **Normalization** | NFKC, CRLF normalization, volatile field stripping |
-| **PyFloat** | Python `repr(float)` â€” shortest round-tripping decimal |
+| **PyFloat** | Python `repr(float)` — shortest round-tripping decimal |
 
 ---
 
@@ -302,7 +302,7 @@ Layered source layout (`java/src/main/java/io/webweavex/`):
 
 ```xml
 <dependency>
-    <groupId>io.webweavex</groupId>
+    <groupId>io.github.piyush-mishra-00</groupId>
     <artifactId>webweavex</artifactId>
     <version>3.0.0</version>
 </dependency>
@@ -311,7 +311,7 @@ Layered source layout (`java/src/main/java/io/webweavex/`):
 ### Gradle
 
 ```groovy
-implementation 'io.webweavex:webweavex:3.0.0'
+implementation 'io.github.piyush-mishra-00:webweavex:3.0.0'
 ```
 
 ### First program
@@ -381,10 +381,18 @@ System.out.println(result.get("equivalent")); // true
 
 ```java
 import io.webweavex.crypto.Kaalka;
+import io.webweavex.crypto.KaalkaAesGcm;
+import io.webweavex.crypto.KaalkaSession;
+
 Map<String, Object> encrypted = Kaalka.encryptValueEnvelope(Map.of("secret", "data"), "my-key");
 String ciphertext = (String) encrypted.get("encrypted");
 Map<String, Object> decrypted = Kaalka.decryptValueEnvelope(ciphertext, "my-key");
 System.out.println(decrypted.get("decrypted"));
+
+// PBKDF2-HMAC-SHA256 (100,000 iterations) + AES-256-GCM authenticated session sealing
+Map<String, Object> sealed = KaalkaSession.encryptSessionState(Map.of("user", "agent-1"), "session-key");
+Map<String, Object> restored = KaalkaSession.decryptSessionState(sealed, "session-key");
+System.out.println(restored.get("session"));
 ```
 
 ### Runtime graph fingerprinting
@@ -423,14 +431,14 @@ System.out.println(normalized); // "Hello World"
 |--------|--------|
 | Runtime | Java **17+** |
 | Build | Maven 3.6+ or Gradle 7.6+ |
-| Install | `io.webweavex:webweavex:3.0.0` |
+| Install | `io.github.piyush-mishra-00:webweavex:3.0.0` |
 | Dependencies | Zero external runtime dependencies |
 
 ---
 
 ## Versioning
 
-WebWeaveX follows Semantic Versioning â€” **MAJOR.MINOR.PATCH**.
+WebWeaveX follows Semantic Versioning — **MAJOR.MINOR.PATCH**.
 The version is synchronized across all SDKs: PyPI, npm, pub.dev, Maven Central, and Gradle share the same `3.0.0`.
 
 ---
@@ -489,30 +497,30 @@ Yes. Every output is a bounded, deterministic, evidence-carrying IR that agents 
 
 ## Roadmap
 
-See [ROADMAP.md](../ROADMAP.md).
+See [ROADMAP.md](ROADMAP.md).
 
 ---
 
 ## Contributing
 
-See [CONTRIBUTING.md](../CONTRIBUTING.md) and [CODE_OF_CONDUCT.md](../CODE_OF_CONDUCT.md).
+See [CONTRIBUTING.md](CONTRIBUTING.md) and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
 
 ---
 
 ## Security
 
-See [SECURITY.md](../SECURITY.md). Report issues responsibly.
+See [SECURITY.md](SECURITY.md). Report issues responsibly.
 
 ---
 
 ## License
 
-Apache License 2.0 â€” [LICENSE](../LICENSE)
+Apache License 2.0 — [LICENSE](LICENSE)
 
 ---
 
 <p align="center">
-  <strong>WebWeaveX is deterministic runtime cognition infrastructure â€” not a disposable scraper, not AGI hype, not an LLM wrapper.</strong>
+  <strong>WebWeaveX is deterministic runtime cognition infrastructure — not a disposable scraper, not AGI hype, not an LLM wrapper.</strong>
 </p>
 
 <p align="center">

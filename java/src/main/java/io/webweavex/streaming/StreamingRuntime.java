@@ -34,7 +34,7 @@ import java.util.stream.Collectors;
  * (0 forbidden; the FS memory engine + the filesystem-snapshot fallback are the only OS touch
  * points, neither hit on the parity-proven paths). Reuses the certified connector engines
  * ({@link DatabaseConnectors}, {@link ApiConnectors}, {@link StreamConnectors}, …), the
- * determinism/crypto/json substrate, and {@link ExecutionRuntime#buildUnifiedRuntimeGraph}.
+ * determinism/crypto/json substrate, and {@link io.webweavex.execution.ExecutionRuntime}.
  */
 public final class StreamingRuntime {
 

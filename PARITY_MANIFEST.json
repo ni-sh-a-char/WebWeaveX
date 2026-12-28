@@ -1,0 +1,2569 @@
+{
+  "version": "3.0.0",
+  "language": "java",
+  "total_apis": 427,
+  "apis": [
+    {
+      "python_api": "recover_modal_runtime",
+      "java_class": "io.webweavex.adaptive.ModalRecovery",
+      "java_method": "recoverModalRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "heal_selector",
+      "java_class": "io.webweavex.adaptive.SelectorHealing",
+      "java_method": "healSelector",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "extract_ui_semantics",
+      "java_class": "io.webweavex.application.ApplicationCognitionRuntime",
+      "java_method": "extractUiSemantics",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_form_runtime",
+      "java_class": "io.webweavex.application.ApplicationCognitionRuntime",
+      "java_method": "buildFormRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_dashboard_runtime",
+      "java_class": "io.webweavex.application.ApplicationCognitionRuntime",
+      "java_method": "buildDashboardRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_navigation_semantics",
+      "java_class": "io.webweavex.application.ApplicationCognitionRuntime",
+      "java_method": "buildNavigationSemantics",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "recover_application_runtime",
+      "java_class": "io.webweavex.application.ApplicationCognitionRuntime",
+      "java_method": "recoverApplicationRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_application_state",
+      "java_class": "io.webweavex.application.ApplicationCognitionRuntime",
+      "java_method": "buildApplicationState",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_application_transitions",
+      "java_class": "io.webweavex.application.ApplicationCognitionRuntime",
+      "java_method": "buildApplicationTransitions",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_action_graph",
+      "java_class": "io.webweavex.application.ApplicationCognitionRuntime",
+      "java_method": "buildActionGraph",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_workflow_graph",
+      "java_class": "io.webweavex.application.ApplicationCognitionRuntime",
+      "java_method": "buildWorkflowGraph",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "resolve_application_intent",
+      "java_class": "io.webweavex.application.ApplicationCognitionRuntime",
+      "java_method": "resolveApplicationIntent",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_application_context",
+      "java_class": "io.webweavex.application.ApplicationCognitionRuntime",
+      "java_method": "buildApplicationContext",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "remember_application_runtime",
+      "java_class": "io.webweavex.application.ApplicationCognitionRuntime",
+      "java_method": "rememberApplicationRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "run_application_cognition",
+      "java_class": "io.webweavex.application.ApplicationCognitionRuntime",
+      "java_method": "runApplicationCognition",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_runtime_goal",
+      "java_class": "io.webweavex.application.ObjectiveExecution",
+      "java_method": "buildRuntimeGoal",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "execute_runtime_objective",
+      "java_class": "io.webweavex.application.ObjectiveExecution",
+      "java_method": "executeRuntimeObjective",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "parse_python_ast",
+      "java_class": "io.webweavex.ast.PythonAstEngine",
+      "java_method": "parsePythonAst",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "resolve_symbols",
+      "java_class": "io.webweavex.ast.SemanticAstIr",
+      "java_method": "resolveSymbols",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_control_flow_graph",
+      "java_class": "io.webweavex.ast.SemanticAstIr",
+      "java_method": "buildControlFlowGraph",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "reconstruct_execution_paths",
+      "java_class": "io.webweavex.ast.SemanticAstIr",
+      "java_method": "reconstructExecutionPaths",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "compile_semantic_ast_ir",
+      "java_class": "io.webweavex.ast.SemanticAstIr",
+      "java_method": "compileSemanticAstIr",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "authenticate_runtime",
+      "java_class": "io.webweavex.auth.AuthenticationRuntime",
+      "java_method": "authenticateRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_runtime_causality",
+      "java_class": "io.webweavex.causality.CausalityRuntime",
+      "java_method": "buildRuntimeCausality",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_event_chain",
+      "java_class": "io.webweavex.causality.CausalityRuntime",
+      "java_method": "buildEventChain",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "align_cross_runtime_events",
+      "java_class": "io.webweavex.causality.CausalityRuntime",
+      "java_method": "alignCrossRuntimeEvents",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_runtime_dependencies",
+      "java_class": "io.webweavex.causality.CausalityRuntime",
+      "java_method": "buildRuntimeDependencies",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_workflow_propagation",
+      "java_class": "io.webweavex.causality.CausalityRuntime",
+      "java_method": "buildWorkflowPropagation",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_causal_graph",
+      "java_class": "io.webweavex.causality.CausalityRuntime",
+      "java_method": "buildCausalGraph",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_state_transitions",
+      "java_class": "io.webweavex.causality.CausalityRuntime",
+      "java_method": "buildStateTransitions",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_runtime_sequence",
+      "java_class": "io.webweavex.causality.CausalityRuntime",
+      "java_method": "buildRuntimeSequence",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_runtime_timeline",
+      "java_class": "io.webweavex.causality.CausalityRuntime",
+      "java_method": "buildRuntimeTimeline",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "correlate_runtime_mutations",
+      "java_class": "io.webweavex.causality.CausalityRuntime",
+      "java_method": "correlateRuntimeMutations",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_distributed_causality",
+      "java_class": "io.webweavex.causality.CausalityRuntime",
+      "java_method": "buildDistributedCausality",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "bridge_browser_native_runtime",
+      "java_class": "io.webweavex.causality.CausalityRuntime",
+      "java_method": "bridgeBrowserNativeRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "bridge_electron_terminal_runtime",
+      "java_class": "io.webweavex.causality.CausalityRuntime",
+      "java_method": "bridgeElectronTerminalRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "track_notification_causality",
+      "java_class": "io.webweavex.causality.CausalityRuntime",
+      "java_method": "trackNotificationCausality",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "track_process_causality",
+      "java_class": "io.webweavex.causality.CausalityRuntime",
+      "java_method": "trackProcessCausality",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "recover_causal_runtime",
+      "java_class": "io.webweavex.causality.CausalityRuntime",
+      "java_method": "recoverCausalRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "replay_causal_runtime",
+      "java_class": "io.webweavex.causality.CausalityRuntime",
+      "java_method": "replayCausalRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "compile_causal_runtime_ir",
+      "java_class": "io.webweavex.causality.CausalityRuntime",
+      "java_method": "compileCausalRuntimeIr",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "causal_runtime_ir_to_graph",
+      "java_class": "io.webweavex.causality.CausalityRuntime",
+      "java_method": "causalRuntimeIrToGraph",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "remember_causal_runtime",
+      "java_class": "io.webweavex.causality.CausalityRuntime",
+      "java_method": "rememberCausalRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "save_causal_memory",
+      "java_class": "io.webweavex.causality.CausalityRuntime",
+      "java_method": "saveCausalMemory",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "load_causal_memory",
+      "java_class": "io.webweavex.causality.CausalityRuntime",
+      "java_method": "loadCausalMemory",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "run_causality_runtime",
+      "java_class": "io.webweavex.causality.CausalityRuntime",
+      "java_method": "runCausalityRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "run_causality_for_extraction",
+      "java_class": "io.webweavex.causality.CausalityRuntime",
+      "java_method": "runCausalityForExtraction",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "extract_api_runtime",
+      "java_class": "io.webweavex.connectors.ApiConnectors",
+      "java_method": "extractApiRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "extract_graphql_runtime",
+      "java_class": "io.webweavex.connectors.ApiConnectors",
+      "java_method": "extractGraphqlRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "extract_grpc_runtime",
+      "java_class": "io.webweavex.connectors.ApiConnectors",
+      "java_method": "extractGrpcRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "extract_container_runtime",
+      "java_class": "io.webweavex.connectors.ContainerConnector",
+      "java_method": "extractContainerRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "extract_docker_runtime",
+      "java_class": "io.webweavex.connectors.ContainerConnector",
+      "java_method": "extractDockerRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "extract_database_runtime",
+      "java_class": "io.webweavex.connectors.DatabaseConnectors",
+      "java_method": "extractDatabaseRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "extract_postgres_runtime",
+      "java_class": "io.webweavex.connectors.DatabaseConnectors",
+      "java_method": "extractPostgresRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "extract_mysql_runtime",
+      "java_class": "io.webweavex.connectors.DatabaseConnectors",
+      "java_method": "extractMysqlRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "extract_sqlite_runtime",
+      "java_class": "io.webweavex.connectors.DatabaseConnectors",
+      "java_method": "extractSqliteRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "extract_redis_runtime",
+      "java_class": "io.webweavex.connectors.DatabaseConnectors",
+      "java_method": "extractRedisRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "extract_ide_runtime",
+      "java_class": "io.webweavex.connectors.IdeConnector",
+      "java_method": "extractIdeRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "extract_kubernetes_runtime",
+      "java_class": "io.webweavex.connectors.KubernetesConnector",
+      "java_method": "extractKubernetesRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "extract_runtime_streams",
+      "java_class": "io.webweavex.connectors.StreamConnectors",
+      "java_method": "extractRuntimeStreams",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "extract_kafka_runtime",
+      "java_class": "io.webweavex.connectors.StreamConnectors",
+      "java_method": "extractKafkaRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "extract_websocket_runtime",
+      "java_class": "io.webweavex.connectors.StreamConnectors",
+      "java_method": "extractWebsocketRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "extract_telemetry_runtime",
+      "java_class": "io.webweavex.connectors.TelemetryConnector",
+      "java_method": "extractTelemetryRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "compute_deterministic_hash",
+      "java_class": "io.webweavex.crypto.Hashing",
+      "java_method": "computeDeterministicHash",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "sha256_hex",
+      "java_class": "io.webweavex.crypto.Hashing",
+      "java_method": "sha256Hex",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "compute_kaalka_hash",
+      "java_class": "io.webweavex.crypto.Kaalka",
+      "java_method": "computeKaalkaHash",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "encrypt_value",
+      "java_class": "io.webweavex.crypto.Kaalka",
+      "java_method": "encryptValue",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "decrypt_value",
+      "java_class": "io.webweavex.crypto.Kaalka",
+      "java_method": "decryptValue",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "encrypt_value_envelope",
+      "java_class": "io.webweavex.crypto.Kaalka",
+      "java_method": "encryptValueEnvelope",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "decrypt_value_envelope",
+      "java_class": "io.webweavex.crypto.Kaalka",
+      "java_method": "decryptValueEnvelope",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "derive_aes_gcm_key",
+      "java_class": "io.webweavex.crypto.KaalkaAesGcm",
+      "java_method": "deriveAesGcmKey",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "seal",
+      "java_class": "io.webweavex.crypto.KaalkaAesGcm",
+      "java_method": "seal",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "unseal",
+      "java_class": "io.webweavex.crypto.KaalkaAesGcm",
+      "java_method": "unseal",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "encrypt_aes_gcm",
+      "java_class": "io.webweavex.crypto.KaalkaAesGcm",
+      "java_method": "encryptAesGcm",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "decrypt_aes_gcm",
+      "java_class": "io.webweavex.crypto.KaalkaAesGcm",
+      "java_method": "decryptAesGcm",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "encrypt_session_state",
+      "java_class": "io.webweavex.crypto.KaalkaSession",
+      "java_method": "encryptSessionState",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "decrypt_session_state",
+      "java_class": "io.webweavex.crypto.KaalkaSession",
+      "java_method": "decryptSessionState",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "parse_kaalka_time_key",
+      "java_class": "io.webweavex.crypto.KaalkaV5Proc",
+      "java_method": "parseKaalkaTimeKey",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "encrypt_bytes",
+      "java_class": "io.webweavex.crypto.KaalkaV5Proc",
+      "java_method": "encryptBytes",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "decrypt_bytes",
+      "java_class": "io.webweavex.crypto.KaalkaV5Proc",
+      "java_method": "decryptBytes",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "kaalka_time_key_round_trips",
+      "java_class": "io.webweavex.crypto.TimeKey",
+      "java_method": "kaalkaTimeKeyRoundTrips",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "derive_kaalka_time_key",
+      "java_class": "io.webweavex.crypto.TimeKey",
+      "java_method": "deriveKaalkaTimeKey",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "canonical_json_encode",
+      "java_class": "io.webweavex.determinism.CanonicalJson",
+      "java_method": "canonicalJsonEncode",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "compute",
+      "java_class": "io.webweavex.determinism.GlobalRuntimeFingerprint",
+      "java_method": "compute",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "of",
+      "java_class": "io.webweavex.determinism.Normalization",
+      "java_method": "of",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "normalize_runtime_value",
+      "java_class": "io.webweavex.determinism.Normalization",
+      "java_method": "normalizeRuntimeValue",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "code_point_compare",
+      "java_class": "io.webweavex.determinism.Normalization",
+      "java_method": "codePointCompare",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "canonicalize_number",
+      "java_class": "io.webweavex.determinism.Normalization",
+      "java_method": "canonicalizeNumber",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "stable_sort_keys",
+      "java_class": "io.webweavex.determinism.Normalization",
+      "java_method": "stableSortKeys",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "str",
+      "java_class": "io.webweavex.determinism.Py",
+      "java_method": "str",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "truthy",
+      "java_class": "io.webweavex.determinism.Py",
+      "java_method": "truthy",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "as_map",
+      "java_class": "io.webweavex.determinism.Py",
+      "java_method": "asMap",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "as_list",
+      "java_class": "io.webweavex.determinism.Py",
+      "java_method": "asList",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "get",
+      "java_class": "io.webweavex.determinism.Py",
+      "java_method": "get",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "py_float_repr",
+      "java_class": "io.webweavex.determinism.PyFloat",
+      "java_method": "pyFloatRepr",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "dumps_compact_ascii",
+      "java_class": "io.webweavex.determinism.PyJson",
+      "java_method": "dumpsCompactAscii",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "dumps_default_ascii",
+      "java_class": "io.webweavex.determinism.PyJson",
+      "java_method": "dumpsDefaultAscii",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "dumps_compact_unicode",
+      "java_class": "io.webweavex.determinism.PyJson",
+      "java_method": "dumpsCompactUnicode",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "dumps",
+      "java_class": "io.webweavex.determinism.PyJson",
+      "java_method": "dumps",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "loads",
+      "java_class": "io.webweavex.determinism.PyJsonParse",
+      "java_method": "loads",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "str",
+      "java_class": "io.webweavex.determinism.PyRepr",
+      "java_method": "str",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "repr",
+      "java_class": "io.webweavex.determinism.PyRepr",
+      "java_method": "repr",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "round",
+      "java_class": "io.webweavex.determinism.PyRound",
+      "java_method": "round",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "is_py_whitespace",
+      "java_class": "io.webweavex.determinism.PyText",
+      "java_method": "isPyWhitespace",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "splitlines",
+      "java_class": "io.webweavex.determinism.PyText",
+      "java_method": "splitlines",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "strip",
+      "java_class": "io.webweavex.determinism.PyText",
+      "java_method": "strip",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "lstrip",
+      "java_class": "io.webweavex.determinism.PyText",
+      "java_method": "lstrip",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "stable_serialize",
+      "java_class": "io.webweavex.determinism.StableSerialize",
+      "java_method": "stableSerialize",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "run_autonomous_extraction",
+      "java_class": "io.webweavex.distributed.AutonomousExtraction",
+      "java_method": "runAutonomousExtraction",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "save_distributed_checkpoint",
+      "java_class": "io.webweavex.distributed.DistributedCheckpoint",
+      "java_method": "saveDistributedCheckpoint",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "load_distributed_checkpoint",
+      "java_class": "io.webweavex.distributed.DistributedCheckpoint",
+      "java_method": "loadDistributedCheckpoint",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "extract_document_runtime",
+      "java_class": "io.webweavex.documents.DocumentRuntime",
+      "java_method": "extractDocumentRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "extract_rhetorical_structure",
+      "java_class": "io.webweavex.documents.DocumentSemanticIr",
+      "java_method": "extractRhetoricalStructure",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "assign_semantic_roles",
+      "java_class": "io.webweavex.documents.DocumentSemanticIr",
+      "java_method": "assignSemanticRoles",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "parse_rhetorical_structure",
+      "java_class": "io.webweavex.documents.DocumentSemanticIr",
+      "java_method": "parseRhetoricalStructure",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "reconstruct_argument_dependencies",
+      "java_class": "io.webweavex.documents.DocumentSemanticIr",
+      "java_method": "reconstructArgumentDependencies",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_argument_dependencies",
+      "java_class": "io.webweavex.documents.DocumentSemanticIr",
+      "java_method": "buildArgumentDependencies",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_argument_graph",
+      "java_class": "io.webweavex.documents.DocumentSemanticIr",
+      "java_method": "buildArgumentGraph",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "parse_semantic_discourse",
+      "java_class": "io.webweavex.documents.DocumentSemanticIr",
+      "java_method": "parseSemanticDiscourse",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "model_concept_transitions",
+      "java_class": "io.webweavex.documents.DocumentSemanticIr",
+      "java_method": "modelConceptTransitions",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "model_semantic_transitions",
+      "java_class": "io.webweavex.documents.DocumentSemanticIr",
+      "java_method": "modelSemanticTransitions",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "model_concept_progression",
+      "java_class": "io.webweavex.documents.DocumentSemanticIr",
+      "java_method": "modelConceptProgression",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "extract_headings",
+      "java_class": "io.webweavex.documents.DocumentSemanticIr",
+      "java_method": "extractHeadings",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "extract_sections",
+      "java_class": "io.webweavex.documents.DocumentSemanticIr",
+      "java_method": "extractSections",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "extract_instructional_flow",
+      "java_class": "io.webweavex.documents.DocumentSemanticIr",
+      "java_method": "extractInstructionalFlow",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "analyze_instructional_semantics",
+      "java_class": "io.webweavex.documents.DocumentSemanticIr",
+      "java_method": "analyzeInstructionalSemantics",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "extract_tutorial_flow",
+      "java_class": "io.webweavex.documents.DocumentSemanticIr",
+      "java_method": "extractTutorialFlow",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "reconstruct_tutorial_dependencies",
+      "java_class": "io.webweavex.documents.DocumentSemanticIr",
+      "java_method": "reconstructTutorialDependencies",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "infer_tutorial_prerequisites",
+      "java_class": "io.webweavex.documents.DocumentSemanticIr",
+      "java_method": "inferTutorialPrerequisites",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "resolve_coreferences",
+      "java_class": "io.webweavex.documents.DocumentSemanticIr",
+      "java_method": "resolveCoreferences",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_coreference_graph",
+      "java_class": "io.webweavex.documents.DocumentSemanticIr",
+      "java_method": "buildCoreferenceGraph",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_document_dependency_graph",
+      "java_class": "io.webweavex.documents.DocumentSemanticIr",
+      "java_method": "buildDocumentDependencyGraph",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_document_semantic_ir",
+      "java_class": "io.webweavex.documents.DocumentSemanticIr",
+      "java_method": "buildDocumentSemanticIr",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "compile_document_ir",
+      "java_class": "io.webweavex.documents.DocumentSemanticIr",
+      "java_method": "compileDocumentIr",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "query_documents",
+      "java_class": "io.webweavex.documents.DocumentSemanticIr",
+      "java_method": "queryDocuments",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "evolve_selector_runtime",
+      "java_class": "io.webweavex.evolution.EvolutionRuntime",
+      "java_method": "evolveSelectorRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_runtime_evolution",
+      "java_class": "io.webweavex.evolution.EvolutionRuntime",
+      "java_method": "buildRuntimeEvolution",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "evolve_workflow_runtime",
+      "java_class": "io.webweavex.evolution.EvolutionRuntime",
+      "java_method": "evolveWorkflowRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "evolve_semantic_runtime",
+      "java_class": "io.webweavex.evolution.EvolutionRuntime",
+      "java_method": "evolveSemanticRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "evolve_runtime_topology",
+      "java_class": "io.webweavex.evolution.EvolutionRuntime",
+      "java_method": "evolveRuntimeTopology",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_runtime_strategy",
+      "java_class": "io.webweavex.evolution.EvolutionRuntime",
+      "java_method": "buildRuntimeStrategy",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "repair_runtime_failures",
+      "java_class": "io.webweavex.evolution.EvolutionRuntime",
+      "java_method": "repairRuntimeFailures",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "evolve_recovery_order",
+      "java_class": "io.webweavex.evolution.EvolutionRuntime",
+      "java_method": "evolveRecoveryOrder",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "optimize_runtime_execution",
+      "java_class": "io.webweavex.evolution.EvolutionRuntime",
+      "java_method": "optimizeRuntimeExecution",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "adapt_runtime_strategy",
+      "java_class": "io.webweavex.evolution.EvolutionRuntime",
+      "java_method": "adaptRuntimeStrategy",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_runtime_mutations",
+      "java_class": "io.webweavex.evolution.EvolutionRuntime",
+      "java_method": "buildRuntimeMutations",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_runtime_lineage",
+      "java_class": "io.webweavex.evolution.EvolutionRuntime",
+      "java_method": "buildRuntimeLineage",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_runtime_policy",
+      "java_class": "io.webweavex.evolution.EvolutionRuntime",
+      "java_method": "buildRuntimePolicy",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "enforce_runtime_policy",
+      "java_class": "io.webweavex.evolution.EvolutionRuntime",
+      "java_method": "enforceRuntimePolicy",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_runtime_patterns",
+      "java_class": "io.webweavex.evolution.EvolutionRuntime",
+      "java_method": "buildRuntimePatterns",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "converge_runtime_evolution",
+      "java_class": "io.webweavex.evolution.EvolutionRuntime",
+      "java_method": "convergeRuntimeEvolution",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "diff_evolution_runtime",
+      "java_class": "io.webweavex.evolution.EvolutionRuntime",
+      "java_method": "diffEvolutionRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_runtime_evolution_graph",
+      "java_class": "io.webweavex.evolution.EvolutionRuntime",
+      "java_method": "buildRuntimeEvolutionGraph",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "compile_evolution_runtime_ir",
+      "java_class": "io.webweavex.evolution.EvolutionRuntime",
+      "java_method": "compileEvolutionRuntimeIr",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "evolution_runtime_ir_to_graph",
+      "java_class": "io.webweavex.evolution.EvolutionRuntime",
+      "java_method": "evolutionRuntimeIrToGraph",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "remember_evolution_runtime",
+      "java_class": "io.webweavex.evolution.EvolutionRuntime",
+      "java_method": "rememberEvolutionRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "save_evolution_runtime",
+      "java_class": "io.webweavex.evolution.EvolutionRuntime",
+      "java_method": "saveEvolutionRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "load_evolution_runtime",
+      "java_class": "io.webweavex.evolution.EvolutionRuntime",
+      "java_method": "loadEvolutionRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "run_evolution_runtime",
+      "java_class": "io.webweavex.evolution.EvolutionRuntime",
+      "java_method": "runEvolutionRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "run_evolution_for_extraction",
+      "java_class": "io.webweavex.evolution.EvolutionRuntime",
+      "java_method": "runEvolutionForExtraction",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_runtime_sandbox",
+      "java_class": "io.webweavex.execution.ExecutionRuntime",
+      "java_method": "buildRuntimeSandbox",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_runtime_action",
+      "java_class": "io.webweavex.execution.ExecutionRuntime",
+      "java_method": "buildRuntimeAction",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "execute_runtime_action",
+      "java_class": "io.webweavex.execution.ExecutionRuntime",
+      "java_method": "executeRuntimeAction",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_runtime_permissions",
+      "java_class": "io.webweavex.execution.ExecutionRuntime",
+      "java_method": "buildRuntimePermissions",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "validate_runtime_permissions",
+      "java_class": "io.webweavex.execution.ExecutionRuntime",
+      "java_method": "validateRuntimePermissions",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_runtime_policy",
+      "java_class": "io.webweavex.execution.ExecutionRuntime",
+      "java_method": "buildRuntimePolicy",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "enforce_runtime_policy",
+      "java_class": "io.webweavex.execution.ExecutionRuntime",
+      "java_method": "enforceRuntimePolicy",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "track_runtime_mutations",
+      "java_class": "io.webweavex.execution.ExecutionRuntime",
+      "java_method": "trackRuntimeMutations",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "begin_runtime_transaction",
+      "java_class": "io.webweavex.execution.ExecutionRuntime",
+      "java_method": "beginRuntimeTransaction",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "commit_runtime_transaction",
+      "java_class": "io.webweavex.execution.ExecutionRuntime",
+      "java_method": "commitRuntimeTransaction",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "apply_runtime_transition",
+      "java_class": "io.webweavex.execution.ExecutionRuntime",
+      "java_method": "applyRuntimeTransition",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "enqueue_runtime_action",
+      "java_class": "io.webweavex.execution.ExecutionRuntime",
+      "java_method": "enqueueRuntimeAction",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "dequeue_runtime_action",
+      "java_class": "io.webweavex.execution.ExecutionRuntime",
+      "java_method": "dequeueRuntimeAction",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_runtime_workers",
+      "java_class": "io.webweavex.execution.ExecutionRuntime",
+      "java_method": "buildRuntimeWorkers",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "federate_runtime_execution",
+      "java_class": "io.webweavex.execution.ExecutionRuntime",
+      "java_method": "federateRuntimeExecution",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "coordinate_runtime_execution",
+      "java_class": "io.webweavex.execution.ExecutionRuntime",
+      "java_method": "coordinateRuntimeExecution",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "recover_runtime_execution",
+      "java_class": "io.webweavex.execution.ExecutionRuntime",
+      "java_method": "recoverRuntimeExecution",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "restore_runtime_checkpoint",
+      "java_class": "io.webweavex.execution.ExecutionRuntime",
+      "java_method": "restoreRuntimeCheckpoint",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "rollback_runtime_state",
+      "java_class": "io.webweavex.execution.ExecutionRuntime",
+      "java_method": "rollbackRuntimeState",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_execution_state",
+      "java_class": "io.webweavex.execution.ExecutionRuntime",
+      "java_method": "buildExecutionState",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "schedule_runtime_execution",
+      "java_class": "io.webweavex.execution.ExecutionRuntime",
+      "java_method": "scheduleRuntimeExecution",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "replay_runtime_execution",
+      "java_class": "io.webweavex.execution.ExecutionRuntime",
+      "java_method": "replayRuntimeExecution",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "crawl",
+      "java_class": "io.webweavex.fetch.Crawler",
+      "java_method": "crawl",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "fetch_sync",
+      "java_class": "io.webweavex.fetch.JavaNetTransport",
+      "java_method": "fetchSync",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "fetch_async",
+      "java_class": "io.webweavex.fetch.JavaNetTransport",
+      "java_method": "fetchAsync",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "assess",
+      "java_class": "io.webweavex.graph.GraphConsistency",
+      "java_method": "assess",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "prove",
+      "java_class": "io.webweavex.graph.GraphConsistency",
+      "java_method": "prove",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "model",
+      "java_class": "io.webweavex.graph.GraphEntropy",
+      "java_method": "model",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "check",
+      "java_class": "io.webweavex.graph.GraphInvariants",
+      "java_method": "check",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "reconstruct_graph",
+      "java_class": "io.webweavex.graph.GraphReconstruction",
+      "java_method": "reconstructGraph",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_parity_runtime_graph",
+      "java_class": "io.webweavex.graph.RuntimeGraph",
+      "java_method": "buildParityRuntimeGraph",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "normalize_runtime_graph",
+      "java_class": "io.webweavex.graph.RuntimeGraph",
+      "java_method": "normalizeRuntimeGraph",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "normalize_contract",
+      "java_class": "io.webweavex.graph.RuntimeGraph",
+      "java_method": "normalizeContract",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "graph_fingerprint",
+      "java_class": "io.webweavex.graph.RuntimeGraph",
+      "java_method": "graphFingerprint",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "validate",
+      "java_class": "io.webweavex.graph.SemanticEdge",
+      "java_method": "validate",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "validate",
+      "java_class": "io.webweavex.graph.SemanticGraphValidator",
+      "java_method": "validate",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "prove",
+      "java_class": "io.webweavex.graph.TopologyProof",
+      "java_method": "prove",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_browser_profile",
+      "java_class": "io.webweavex.identity.IdentityRuntime",
+      "java_method": "buildBrowserProfile",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_user_agent_runtime",
+      "java_class": "io.webweavex.identity.IdentityRuntime",
+      "java_method": "buildUserAgentRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_platform_runtime",
+      "java_class": "io.webweavex.identity.IdentityRuntime",
+      "java_method": "buildPlatformRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_language_runtime",
+      "java_class": "io.webweavex.identity.IdentityRuntime",
+      "java_method": "buildLanguageRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_timezone_runtime",
+      "java_class": "io.webweavex.identity.IdentityRuntime",
+      "java_method": "buildTimezoneRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_webgl_runtime",
+      "java_class": "io.webweavex.identity.IdentityRuntime",
+      "java_method": "buildWebglRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_canvas_runtime",
+      "java_class": "io.webweavex.identity.IdentityRuntime",
+      "java_method": "buildCanvasRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_font_runtime",
+      "java_class": "io.webweavex.identity.IdentityRuntime",
+      "java_method": "buildFontRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_media_device_runtime",
+      "java_class": "io.webweavex.identity.IdentityRuntime",
+      "java_method": "buildMediaDeviceRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_navigator_runtime",
+      "java_class": "io.webweavex.identity.IdentityRuntime",
+      "java_method": "buildNavigatorRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "normalize_browser_fingerprint",
+      "java_class": "io.webweavex.identity.IdentityRuntime",
+      "java_method": "normalizeBrowserFingerprint",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "compute_runtime_entropy",
+      "java_class": "io.webweavex.identity.IdentityRuntime",
+      "java_method": "computeRuntimeEntropy",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "fingerprint_browser_identity",
+      "java_class": "io.webweavex.identity.IdentityRuntime",
+      "java_method": "fingerprintBrowserIdentity",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_browser_identity",
+      "java_class": "io.webweavex.identity.IdentityRuntime",
+      "java_method": "buildBrowserIdentity",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "save_browser_identity",
+      "java_class": "io.webweavex.identity.IdentityRuntime",
+      "java_method": "saveBrowserIdentity",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "load_browser_identity",
+      "java_class": "io.webweavex.identity.IdentityRuntime",
+      "java_method": "loadBrowserIdentity",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "extract_infinite_scroll",
+      "java_class": "io.webweavex.interaction.InfiniteScroll",
+      "java_method": "extractInfiniteScroll",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_interaction_graph",
+      "java_class": "io.webweavex.interaction.InteractionGraph",
+      "java_method": "buildInteractionGraph",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "record_interaction",
+      "java_class": "io.webweavex.interaction.InteractionReplay",
+      "java_method": "recordInteraction",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "replay_interactions",
+      "java_class": "io.webweavex.interaction.InteractionReplay",
+      "java_method": "replayInteractions",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "extract_paginated_content",
+      "java_class": "io.webweavex.interaction.Pagination",
+      "java_method": "extractPaginatedContent",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "empty_confidence",
+      "java_class": "io.webweavex.ir.IrBase",
+      "java_method": "emptyConfidence",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "empty_lineage",
+      "java_class": "io.webweavex.ir.IrBase",
+      "java_method": "emptyLineage",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "empty_knowledge_ir",
+      "java_class": "io.webweavex.ir.KnowledgeIr",
+      "java_method": "emptyKnowledgeIr",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "compile",
+      "java_class": "io.webweavex.ir.KnowledgeIr",
+      "java_method": "compile",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "compile",
+      "java_class": "io.webweavex.ir.MultimodalIr",
+      "java_method": "compile",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "compile",
+      "java_class": "io.webweavex.ir.SemanticGraphIr",
+      "java_method": "compile",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "compile",
+      "java_class": "io.webweavex.ir.UnifiedRuntimeIr",
+      "java_method": "compile",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "to_graph",
+      "java_class": "io.webweavex.ir.UnifiedRuntimeIr",
+      "java_method": "toGraph",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "runtime_type",
+      "java_class": "io.webweavex.kernel.RuntimeKernel",
+      "java_method": "runtimeType",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "run_pipeline",
+      "java_class": "io.webweavex.kernel.RuntimeKernel",
+      "java_method": "runPipeline",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "get_runtime_kernel",
+      "java_class": "io.webweavex.kernel.RuntimeKernel",
+      "java_method": "getRuntimeKernel",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "reset_singleton_for_test",
+      "java_class": "io.webweavex.kernel.RuntimeKernel",
+      "java_method": "resetSingletonForTest",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "of",
+      "java_class": "io.webweavex.kernel.UniversalInput",
+      "java_method": "of",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "to_dict",
+      "java_class": "io.webweavex.kernel.UniversalInput",
+      "java_method": "toDict",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "source_type",
+      "java_class": "io.webweavex.kernel.UniversalInput",
+      "java_method": "sourceType",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "url",
+      "java_class": "io.webweavex.kernel.UniversalInput",
+      "java_method": "url",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "path",
+      "java_class": "io.webweavex.kernel.UniversalInput",
+      "java_method": "path",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "session",
+      "java_class": "io.webweavex.kernel.UniversalInput",
+      "java_method": "session",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "options",
+      "java_class": "io.webweavex.kernel.UniversalInput",
+      "java_method": "options",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "tick",
+      "java_class": "io.webweavex.kernel.UniversalInput",
+      "java_method": "tick",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build",
+      "java_class": "io.webweavex.kernel.UniversalInput",
+      "java_method": "build",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build",
+      "java_class": "io.webweavex.knowledge.ContradictionLattice",
+      "java_method": "build",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "detect",
+      "java_class": "io.webweavex.knowledge.OntologyConflict",
+      "java_method": "detect",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "reconcile",
+      "java_class": "io.webweavex.knowledge.OntologyReconciliation",
+      "java_method": "reconcile",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "merge_with_evidence",
+      "java_class": "io.webweavex.knowledge.OntologyReconciliation",
+      "java_method": "mergeWithEvidence",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "stamp_ontology_lineage",
+      "java_class": "io.webweavex.knowledge.OntologyReconciliation",
+      "java_method": "stampOntologyLineage",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "identity_hash",
+      "java_class": "io.webweavex.knowledge.SemanticIdentity",
+      "java_method": "identityHash",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "resolve",
+      "java_class": "io.webweavex.knowledge.SemanticIdentity",
+      "java_method": "resolve",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "save_runtime_memory",
+      "java_class": "io.webweavex.memory.MemoryPersistence",
+      "java_method": "saveRuntimeMemory",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "load_runtime_memory",
+      "java_class": "io.webweavex.memory.MemoryPersistence",
+      "java_method": "loadRuntimeMemory",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "save_semantic_memory",
+      "java_class": "io.webweavex.memory.MemoryPersistence",
+      "java_method": "saveSemanticMemory",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "load_semantic_memory",
+      "java_class": "io.webweavex.memory.MemoryPersistence",
+      "java_method": "loadSemanticMemory",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "save_session_envelope",
+      "java_class": "io.webweavex.memory.MemoryPersistence",
+      "java_method": "saveSessionEnvelope",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "load_session_envelope",
+      "java_class": "io.webweavex.memory.MemoryPersistence",
+      "java_method": "loadSessionEnvelope",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "save_adaptive_memory",
+      "java_class": "io.webweavex.memory.MemoryPersistence",
+      "java_method": "saveAdaptiveMemory",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "load_adaptive_memory",
+      "java_class": "io.webweavex.memory.MemoryPersistence",
+      "java_method": "loadAdaptiveMemory",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "save_application_memory",
+      "java_class": "io.webweavex.memory.MemoryPersistence",
+      "java_method": "saveApplicationMemory",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "load_application_memory",
+      "java_class": "io.webweavex.memory.MemoryPersistence",
+      "java_method": "loadApplicationMemory",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "query_runtime_memory",
+      "java_class": "io.webweavex.memory.MemoryQuery",
+      "java_method": "queryRuntimeMemory",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "search_runtime_memory",
+      "java_class": "io.webweavex.memory.MemorySearch",
+      "java_method": "searchRuntimeMemory",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "save_native_runtime",
+      "java_class": "io.webweavex.memory.NativeRuntimePersistence",
+      "java_method": "saveNativeRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "load_native_runtime",
+      "java_class": "io.webweavex.memory.NativeRuntimePersistence",
+      "java_method": "loadNativeRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build",
+      "java_class": "io.webweavex.memory.RuntimeMemory",
+      "java_method": "build",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "stable_memory_hash",
+      "java_class": "io.webweavex.memory.RuntimeMemory",
+      "java_method": "stableMemoryHash",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "append_runtime_history",
+      "java_class": "io.webweavex.memory.RuntimeMemoryRuntime",
+      "java_method": "appendRuntimeHistory",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_knowledge_memory",
+      "java_class": "io.webweavex.memory.RuntimeMemoryRuntime",
+      "java_method": "buildKnowledgeMemory",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_semantic_memory",
+      "java_class": "io.webweavex.memory.RuntimeMemoryRuntime",
+      "java_method": "buildSemanticMemory",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_runtime_lineage_memory",
+      "java_class": "io.webweavex.memory.RuntimeMemoryRuntime",
+      "java_method": "buildRuntimeLineageMemory",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_runtime_memory_graph",
+      "java_class": "io.webweavex.memory.RuntimeMemoryRuntime",
+      "java_method": "buildRuntimeMemoryGraph",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_runtime_index",
+      "java_class": "io.webweavex.memory.RuntimeMemoryRuntime",
+      "java_method": "buildRuntimeIndex",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "replicate_runtime_memory",
+      "java_class": "io.webweavex.memory.RuntimeMemoryRuntime",
+      "java_method": "replicateRuntimeMemory",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "converge_runtime_memory",
+      "java_class": "io.webweavex.memory.RuntimeMemoryRuntime",
+      "java_method": "convergeRuntimeMemory",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_distributed_memory",
+      "java_class": "io.webweavex.memory.RuntimeMemoryRuntime",
+      "java_method": "buildDistributedMemory",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "federate_runtime_memory",
+      "java_class": "io.webweavex.memory.RuntimeMemoryRuntime",
+      "java_method": "federateRuntimeMemory",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "merge_runtime_memories",
+      "java_class": "io.webweavex.memory.RuntimeMemoryRuntime",
+      "java_method": "mergeRuntimeMemories",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_runtime_memory_policy",
+      "java_class": "io.webweavex.memory.RuntimeMemoryRuntime",
+      "java_method": "buildRuntimeMemoryPolicy",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "enforce_memory_policy",
+      "java_class": "io.webweavex.memory.RuntimeMemoryRuntime",
+      "java_method": "enforceMemoryPolicy",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "diff_runtime_memory",
+      "java_class": "io.webweavex.memory.RuntimeMemoryRuntime",
+      "java_method": "diffRuntimeMemory",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "capture_memory_snapshot",
+      "java_class": "io.webweavex.memory.RuntimeMemoryRuntime",
+      "java_method": "captureMemorySnapshot",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "compile_runtime_memory_ir",
+      "java_class": "io.webweavex.memory.RuntimeMemoryRuntime",
+      "java_method": "compileRuntimeMemoryIr",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "runtime_memory_ir_to_graph",
+      "java_class": "io.webweavex.memory.RuntimeMemoryRuntime",
+      "java_method": "runtimeMemoryIrToGraph",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "run_runtime_memory",
+      "java_class": "io.webweavex.memory.RuntimeMemoryRuntime",
+      "java_method": "runRuntimeMemory",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "run_memory_for_extraction",
+      "java_class": "io.webweavex.memory.RuntimeMemoryRuntime",
+      "java_method": "runMemoryForExtraction",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "detect_input_type",
+      "java_class": "io.webweavex.multimodal.MultimodalRuntime",
+      "java_method": "detectInputType",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "extract_ocr",
+      "java_class": "io.webweavex.multimodal.MultimodalRuntime",
+      "java_method": "extractOcr",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "detect_layout_blocks",
+      "java_class": "io.webweavex.multimodal.MultimodalRuntime",
+      "java_method": "detectLayoutBlocks",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "extract_tables",
+      "java_class": "io.webweavex.multimodal.MultimodalRuntime",
+      "java_method": "extractTables",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "extract_forms",
+      "java_class": "io.webweavex.multimodal.MultimodalRuntime",
+      "java_method": "extractForms",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "detect_charts",
+      "java_class": "io.webweavex.multimodal.MultimodalRuntime",
+      "java_method": "detectCharts",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "detect_ui_components",
+      "java_class": "io.webweavex.multimodal.MultimodalRuntime",
+      "java_method": "detectUiComponents",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "compile_multimodal_ir",
+      "java_class": "io.webweavex.multimodal.MultimodalRuntime",
+      "java_method": "compileMultimodalIr",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "extract_multimodal",
+      "java_class": "io.webweavex.multimodal.MultimodalRuntime",
+      "java_method": "extractMultimodal",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "ingest_input",
+      "java_class": "io.webweavex.multimodal.MultimodalRuntime",
+      "java_method": "ingestInput",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "fingerprint",
+      "java_class": "io.webweavex.persistence.FingerprintHex",
+      "java_method": "fingerprint",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "hex_fingerprint",
+      "java_class": "io.webweavex.persistence.FingerprintHex",
+      "java_method": "hexFingerprint",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "kaalka_encrypt_bytes",
+      "java_class": "io.webweavex.persistence.FingerprintHex",
+      "java_method": "kaalkaEncryptBytes",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "dumps_deterministic",
+      "java_class": "io.webweavex.persistence.FingerprintHex",
+      "java_method": "dumpsDeterministic",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "query_graph",
+      "java_class": "io.webweavex.query.GraphQuery",
+      "java_method": "queryGraph",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "query_nodes",
+      "java_class": "io.webweavex.query.GraphQuery",
+      "java_method": "queryNodes",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "query_edges",
+      "java_class": "io.webweavex.query.GraphQuery",
+      "java_method": "queryEdges",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "query_runtime_graph",
+      "java_class": "io.webweavex.query.GraphQuery",
+      "java_method": "queryRuntimeGraph",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "query_knowledge",
+      "java_class": "io.webweavex.query.OntologyQuery",
+      "java_method": "queryKnowledge",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "reason_topology",
+      "java_class": "io.webweavex.query.TopologyReasoning",
+      "java_method": "reasonTopology",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "reconstruct_browser_runtime",
+      "java_class": "io.webweavex.reconstruction.BrowserReconstruction",
+      "java_method": "reconstructBrowserRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "reconstruct_runtime_memory",
+      "java_class": "io.webweavex.reconstruction.MemoryReconstruction",
+      "java_method": "reconstructRuntimeMemory",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "reconstruct_application_runtime",
+      "java_class": "io.webweavex.reconstruction.ReconstructionRuntime",
+      "java_method": "reconstructApplicationRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_runtime_environment",
+      "java_class": "io.webweavex.reconstruction.ReconstructionRuntime",
+      "java_method": "buildRuntimeEnvironment",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "reconstruct_runtime_session",
+      "java_class": "io.webweavex.reconstruction.ReconstructionRuntime",
+      "java_method": "reconstructRuntimeSession",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "reconstruct_runtime_identity",
+      "java_class": "io.webweavex.reconstruction.ReconstructionRuntime",
+      "java_method": "reconstructRuntimeIdentity",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "reconstruct_runtime_topology",
+      "java_class": "io.webweavex.reconstruction.ReconstructionRuntime",
+      "java_method": "reconstructRuntimeTopology",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "reconstruct_connector_runtime",
+      "java_class": "io.webweavex.reconstruction.ReconstructionRuntime",
+      "java_method": "reconstructConnectorRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "recover_reconstructed_runtime",
+      "java_class": "io.webweavex.reconstruction.ReconstructionRuntime",
+      "java_method": "recoverReconstructedRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_runtime_timeline",
+      "java_class": "io.webweavex.reconstruction.ReconstructionRuntime",
+      "java_method": "buildRuntimeTimeline",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_runtime_replay",
+      "java_class": "io.webweavex.reconstruction.ReconstructionRuntime",
+      "java_method": "buildRuntimeReplay",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "rebuild_runtime_state",
+      "java_class": "io.webweavex.reconstruction.ReconstructionRuntime",
+      "java_method": "rebuildRuntimeState",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "clone_runtime_environment",
+      "java_class": "io.webweavex.reconstruction.ReconstructionRuntime",
+      "java_method": "cloneRuntimeEnvironment",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "fabricate_runtime_reality",
+      "java_class": "io.webweavex.reconstruction.ReconstructionRuntime",
+      "java_method": "fabricateRuntimeReality",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "capture_reconstruction_snapshot",
+      "java_class": "io.webweavex.reconstruction.ReconstructionRuntime",
+      "java_method": "captureReconstructionSnapshot",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "restore_reconstruction_snapshot",
+      "java_class": "io.webweavex.reconstruction.ReconstructionRuntime",
+      "java_method": "restoreReconstructionSnapshot",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "save_reconstruction_snapshot",
+      "java_class": "io.webweavex.reconstruction.ReconstructionRuntime",
+      "java_method": "saveReconstructionSnapshot",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "load_reconstruction_snapshot",
+      "java_class": "io.webweavex.reconstruction.ReconstructionRuntime",
+      "java_method": "loadReconstructionSnapshot",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "compile_reconstruction_runtime_ir",
+      "java_class": "io.webweavex.reconstruction.ReconstructionRuntime",
+      "java_method": "compileReconstructionRuntimeIr",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "reconstruction_runtime_ir_to_graph",
+      "java_class": "io.webweavex.reconstruction.ReconstructionRuntime",
+      "java_method": "reconstructionRuntimeIrToGraph",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "run_reconstruction_runtime",
+      "java_class": "io.webweavex.reconstruction.ReconstructionRuntime",
+      "java_method": "runReconstructionRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "run_reconstruction_for_extraction",
+      "java_class": "io.webweavex.reconstruction.ReconstructionRuntime",
+      "java_method": "runReconstructionForExtraction",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "reconstruct_runtime",
+      "java_class": "io.webweavex.reconstruction.RuntimeReconstruction",
+      "java_method": "reconstructRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "validate_reconstructed_runtime",
+      "java_class": "io.webweavex.reconstruction.RuntimeValidation",
+      "java_method": "validateReconstructedRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "validate",
+      "java_class": "io.webweavex.replay.ReplayEquivalence",
+      "java_method": "validate",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "graph_hash",
+      "java_class": "io.webweavex.replay.ReplayEquivalence",
+      "java_method": "graphHash",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "enforce_budget",
+      "java_class": "io.webweavex.repository.ParserEngines",
+      "java_method": "enforceBudget",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "recover_syntax",
+      "java_class": "io.webweavex.repository.ParserEngines",
+      "java_method": "recoverSyntax",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "resolve_symbols",
+      "java_class": "io.webweavex.repository.ParserEngines",
+      "java_method": "resolveSymbols",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_call_graph",
+      "java_class": "io.webweavex.repository.ParserEngines",
+      "java_method": "buildCallGraph",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "resolve_dependencies",
+      "java_class": "io.webweavex.repository.ParserEngines",
+      "java_method": "resolveDependencies",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "resolve_imports",
+      "java_class": "io.webweavex.repository.ParserEngines",
+      "java_method": "resolveImports",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "resolve_runtime",
+      "java_class": "io.webweavex.repository.ParserEngines",
+      "java_method": "resolveRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "resolve_frameworks",
+      "java_class": "io.webweavex.repository.ParserEngines",
+      "java_method": "resolveFrameworks",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "resolve_api_surface",
+      "java_class": "io.webweavex.repository.ParserEngines",
+      "java_method": "resolveApiSurface",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_semantic_graph",
+      "java_class": "io.webweavex.repository.ParserEngines",
+      "java_method": "buildSemanticGraph",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "require_parser_evidence",
+      "java_class": "io.webweavex.repository.ParserEngines",
+      "java_method": "requireParserEvidence",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "compile_repository_ir",
+      "java_class": "io.webweavex.repository.RepositoryIr",
+      "java_method": "compileRepositoryIr",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "compile_repository",
+      "java_class": "io.webweavex.repository.RepositoryIr",
+      "java_method": "compileRepository",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "query_semantics_repository",
+      "java_class": "io.webweavex.repository.RepositoryIr",
+      "java_method": "querySemanticsRepository",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "reason_semantically_runtime",
+      "java_class": "io.webweavex.repository.RepositoryIr",
+      "java_method": "reasonSemanticallyRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "query_repository",
+      "java_class": "io.webweavex.repository.RepositoryQuery",
+      "java_method": "queryRepository",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "replay_semantic_runtime",
+      "java_class": "io.webweavex.semantic.SemanticReplay",
+      "java_method": "replaySemanticRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "extract_semantic_entities",
+      "java_class": "io.webweavex.semantic.SemanticRuntime",
+      "java_method": "extractSemanticEntities",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "resolve_semantic_entities",
+      "java_class": "io.webweavex.semantic.SemanticRuntime",
+      "java_method": "resolveSemanticEntities",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "classify_semantic_domain",
+      "java_class": "io.webweavex.semantic.SemanticRuntime",
+      "java_method": "classifySemanticDomain",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_semantic_ontology",
+      "java_class": "io.webweavex.semantic.SemanticRuntime",
+      "java_method": "buildSemanticOntology",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_semantic_graph",
+      "java_class": "io.webweavex.semantic.SemanticRuntime",
+      "java_method": "buildSemanticGraph",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "extract_document_semantics",
+      "java_class": "io.webweavex.semantic.SemanticRuntime",
+      "java_method": "extractDocumentSemantics",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "extract_table_semantics",
+      "java_class": "io.webweavex.semantic.SemanticRuntime",
+      "java_method": "extractTableSemantics",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "extract_ui_semantics",
+      "java_class": "io.webweavex.semantic.SemanticRuntime",
+      "java_method": "extractUiSemantics",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "extract_repository_semantics",
+      "java_class": "io.webweavex.semantic.SemanticRuntime",
+      "java_method": "extractRepositorySemantics",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "extract_application_semantics",
+      "java_class": "io.webweavex.semantic.SemanticRuntime",
+      "java_method": "extractApplicationSemantics",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "extract_causality_semantics",
+      "java_class": "io.webweavex.semantic.SemanticRuntime",
+      "java_method": "extractCausalitySemantics",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "extract_workflow_semantics",
+      "java_class": "io.webweavex.semantic.SemanticRuntime",
+      "java_method": "extractWorkflowSemantics",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "extract_browser_semantics",
+      "java_class": "io.webweavex.semantic.SemanticRuntime",
+      "java_method": "extractBrowserSemantics",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "extract_runtime_semantics",
+      "java_class": "io.webweavex.semantic.SemanticRuntime",
+      "java_method": "extractRuntimeSemantics",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "align_semantic_runtimes",
+      "java_class": "io.webweavex.semantic.SemanticRuntime",
+      "java_method": "alignSemanticRuntimes",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "diff_semantic_runtime",
+      "java_class": "io.webweavex.semantic.SemanticRuntime",
+      "java_method": "diffSemanticRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "remember_semantic_runtime",
+      "java_class": "io.webweavex.semantic.SemanticRuntime",
+      "java_method": "rememberSemanticRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "compile_semantic_runtime_ir",
+      "java_class": "io.webweavex.semantic.SemanticRuntime",
+      "java_method": "compileSemanticRuntimeIr",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "semantic_runtime_ir_to_graph",
+      "java_class": "io.webweavex.semantic.SemanticRuntime",
+      "java_method": "semanticRuntimeIrToGraph",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "run_semantic_runtime",
+      "java_class": "io.webweavex.semantic.SemanticRuntime",
+      "java_method": "runSemanticRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "run_semantic_for_extraction",
+      "java_class": "io.webweavex.semantic.SemanticRuntime",
+      "java_method": "runSemanticForExtraction",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_stream_timeline",
+      "java_class": "io.webweavex.streaming.StreamingRuntime",
+      "java_method": "buildStreamTimeline",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "replay_stream_events",
+      "java_class": "io.webweavex.streaming.StreamingRuntime",
+      "java_method": "replayStreamEvents",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "extract_filesystem_runtime",
+      "java_class": "io.webweavex.streaming.StreamingRuntime",
+      "java_method": "extractFilesystemRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "extract_cicd_runtime",
+      "java_class": "io.webweavex.streaming.StreamingRuntime",
+      "java_method": "extractCicdRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_live_topology_graph",
+      "java_class": "io.webweavex.streaming.StreamingRuntime",
+      "java_method": "buildLiveTopologyGraph",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "compile_live_runtime_ir",
+      "java_class": "io.webweavex.streaming.StreamingRuntime",
+      "java_method": "compileLiveRuntimeIr",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "live_runtime_ir_to_graph",
+      "java_class": "io.webweavex.streaming.StreamingRuntime",
+      "java_method": "liveRuntimeIrToGraph",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "remember_live_runtime",
+      "java_class": "io.webweavex.streaming.StreamingRuntime",
+      "java_method": "rememberLiveRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "save_live_runtime",
+      "java_class": "io.webweavex.streaming.StreamingRuntime",
+      "java_method": "saveLiveRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "load_live_runtime",
+      "java_class": "io.webweavex.streaming.StreamingRuntime",
+      "java_method": "loadLiveRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "run_live_runtime",
+      "java_class": "io.webweavex.streaming.StreamingRuntime",
+      "java_method": "runLiveRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "make_stream_event",
+      "java_class": "io.webweavex.streaming.StreamingRuntime",
+      "java_method": "makeStreamEvent",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "normalize_stream_events",
+      "java_class": "io.webweavex.streaming.StreamingRuntime",
+      "java_method": "normalizeStreamEvents",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "capture_websocket_frames",
+      "java_class": "io.webweavex.streaming.StreamingRuntime",
+      "java_method": "captureWebsocketFrames",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "track_websocket_connections",
+      "java_class": "io.webweavex.streaming.StreamingRuntime",
+      "java_method": "trackWebsocketConnections",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "capture_dom_mutations",
+      "java_class": "io.webweavex.streaming.StreamingRuntime",
+      "java_method": "captureDomMutations",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_runtime_delta",
+      "java_class": "io.webweavex.synchronization.SyncRuntime",
+      "java_method": "buildRuntimeDelta",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "replay_synchronized_runtime",
+      "java_class": "io.webweavex.synchronization.SyncRuntime",
+      "java_method": "replaySynchronizedRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "capture_runtime_snapshot",
+      "java_class": "io.webweavex.synchronization.SyncRuntime",
+      "java_method": "captureRuntimeSnapshot",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "detect_runtime_drift",
+      "java_class": "io.webweavex.synchronization.SyncRuntime",
+      "java_method": "detectRuntimeDrift",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "diff_runtime_state",
+      "java_class": "io.webweavex.synchronization.SyncRuntime",
+      "java_method": "diffRuntimeState",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "track_runtime_mutations",
+      "java_class": "io.webweavex.synchronization.SyncRuntime",
+      "java_method": "trackRuntimeMutations",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "merge_runtime_realities",
+      "java_class": "io.webweavex.synchronization.SyncRuntime",
+      "java_method": "mergeRuntimeRealities",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "converge_runtime_state",
+      "java_class": "io.webweavex.synchronization.SyncRuntime",
+      "java_method": "convergeRuntimeState",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "synchronize_runtime",
+      "java_class": "io.webweavex.synchronization.SyncRuntime",
+      "java_method": "synchronizeRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "replicate_runtime_reality",
+      "java_class": "io.webweavex.synchronization.SyncRuntime",
+      "java_method": "replicateRuntimeReality",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "federate_runtime_realities",
+      "java_class": "io.webweavex.synchronization.SyncRuntime",
+      "java_method": "federateRuntimeRealities",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "align_runtime_layers",
+      "java_class": "io.webweavex.synchronization.SyncRuntime",
+      "java_method": "alignRuntimeLayers",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "maintain_runtime_continuity",
+      "java_class": "io.webweavex.synchronization.SyncRuntime",
+      "java_method": "maintainRuntimeContinuity",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_runtime_history",
+      "java_class": "io.webweavex.synchronization.SyncRuntime",
+      "java_method": "buildRuntimeHistory",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_sync_timeline",
+      "java_class": "io.webweavex.synchronization.SyncRuntime",
+      "java_method": "buildSyncTimeline",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_runtime_state_graph",
+      "java_class": "io.webweavex.synchronization.SyncRuntime",
+      "java_method": "buildRuntimeStateGraph",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "verify_runtime_consistency",
+      "java_class": "io.webweavex.synchronization.SyncRuntime",
+      "java_method": "verifyRuntimeConsistency",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "compile_synchronization_runtime_ir",
+      "java_class": "io.webweavex.synchronization.SyncRuntime",
+      "java_method": "compileSynchronizationRuntimeIr",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "synchronization_runtime_ir_to_graph",
+      "java_class": "io.webweavex.synchronization.SyncRuntime",
+      "java_method": "synchronizationRuntimeIrToGraph",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "remember_sync_runtime",
+      "java_class": "io.webweavex.synchronization.SyncRuntime",
+      "java_method": "rememberSyncRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "save_sync_memory",
+      "java_class": "io.webweavex.synchronization.SyncRuntime",
+      "java_method": "saveSyncMemory",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "load_sync_memory",
+      "java_class": "io.webweavex.synchronization.SyncRuntime",
+      "java_method": "loadSyncMemory",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "run_synchronized_runtime",
+      "java_class": "io.webweavex.synchronization.SyncRuntime",
+      "java_method": "runSynchronizedRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "run_sync_for_extraction",
+      "java_class": "io.webweavex.synchronization.SyncRuntime",
+      "java_method": "runSyncForExtraction",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_runtime_objective",
+      "java_class": "io.webweavex.workflow.WorkflowRuntime",
+      "java_method": "buildRuntimeObjective",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_workflow_plan",
+      "java_class": "io.webweavex.workflow.WorkflowRuntime",
+      "java_method": "buildWorkflowPlan",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "execute_workflow_plan",
+      "java_class": "io.webweavex.workflow.WorkflowRuntime",
+      "java_method": "executeWorkflowPlan",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_workflow_state",
+      "java_class": "io.webweavex.workflow.WorkflowRuntime",
+      "java_method": "buildWorkflowState",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "navigate_runtime_workflow",
+      "java_class": "io.webweavex.workflow.WorkflowRuntime",
+      "java_method": "navigateRuntimeWorkflow",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_workflow_transitions",
+      "java_class": "io.webweavex.workflow.WorkflowRuntime",
+      "java_method": "buildWorkflowTransitions",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_workflow_dependencies",
+      "java_class": "io.webweavex.workflow.WorkflowRuntime",
+      "java_method": "buildWorkflowDependencies",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "recover_workflow_runtime",
+      "java_class": "io.webweavex.workflow.WorkflowRuntime",
+      "java_method": "recoverWorkflowRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "align_workflow_runtime",
+      "java_class": "io.webweavex.workflow.WorkflowRuntime",
+      "java_method": "alignWorkflowRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "align_workflow_semantics",
+      "java_class": "io.webweavex.workflow.WorkflowRuntime",
+      "java_method": "alignWorkflowSemantics",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "federate_workflow_runtime",
+      "java_class": "io.webweavex.workflow.WorkflowRuntime",
+      "java_method": "federateWorkflowRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "schedule_workflow_execution",
+      "java_class": "io.webweavex.workflow.WorkflowRuntime",
+      "java_method": "scheduleWorkflowExecution",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_workflow_runtime_context",
+      "java_class": "io.webweavex.workflow.WorkflowRuntime",
+      "java_method": "buildWorkflowRuntimeContext",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "build_workflow_graph",
+      "java_class": "io.webweavex.workflow.WorkflowRuntime",
+      "java_method": "buildWorkflowGraph",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "replay_workflow_runtime",
+      "java_class": "io.webweavex.workflow.WorkflowRuntime",
+      "java_method": "replayWorkflowRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "compile_workflow_runtime_ir",
+      "java_class": "io.webweavex.workflow.WorkflowRuntime",
+      "java_method": "compileWorkflowRuntimeIr",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "workflow_runtime_ir_to_graph",
+      "java_class": "io.webweavex.workflow.WorkflowRuntime",
+      "java_method": "workflowRuntimeIrToGraph",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "remember_workflow_runtime",
+      "java_class": "io.webweavex.workflow.WorkflowRuntime",
+      "java_method": "rememberWorkflowRuntime",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "save_workflow_memory",
+      "java_class": "io.webweavex.workflow.WorkflowRuntime",
+      "java_method": "saveWorkflowMemory",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "load_workflow_memory",
+      "java_class": "io.webweavex.workflow.WorkflowRuntime",
+      "java_method": "loadWorkflowMemory",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "run_autonomous_workflow",
+      "java_class": "io.webweavex.workflow.WorkflowRuntime",
+      "java_method": "runAutonomousWorkflow",
+      "status": "Implemented (parity-proven)"
+    },
+    {
+      "python_api": "run_workflow_for_extraction",
+      "java_class": "io.webweavex.workflow.WorkflowRuntime",
+      "java_method": "runWorkflowForExtraction",
+      "status": "Implemented (parity-proven)"
+    }
+  ]
+}
