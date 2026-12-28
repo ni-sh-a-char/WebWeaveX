@@ -4,7 +4,7 @@
 
 ```python
 import webweavex
-webweavex.__version__  # "3.1.0"
+webweavex.__version__  # "3.1.1"
 ```
 
 ## Recommended ingress

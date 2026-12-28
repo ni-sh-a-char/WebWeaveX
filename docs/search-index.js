@@ -7,33 +7,33 @@ window.SEARCH_INDEX = [
   },
   {
     title: "Python — pip install webweavex",
-    keywords: "python pypi pip install extras playwright browser ocr llm full 3.1.0",
+    keywords: "python pypi pip install extras playwright browser ocr llm full 3.1.1",
     url: "platforms.html#python",
-    excerpt: "pip install webweavex — reference implementation, Python 3.10+, v3.1.0."
+    excerpt: "pip install webweavex — reference implementation, Python 3.10+, v3.1.1."
   },
   {
     title: "JavaScript / TypeScript — npm install webweavex",
-    keywords: "javascript typescript npm pnpm yarn node esm commonjs 3.1.0",
+    keywords: "javascript typescript npm pnpm yarn node esm commonjs 3.1.1",
     url: "platforms.html#js",
     excerpt: "npm install webweavex — dual ESM/CJS build with TypeScript declarations, Node 18+."
   },
   {
     title: "Dart / Flutter — dart pub add webweavex",
-    keywords: "dart flutter pub.dev pubspec soup mobile 3.1.0",
+    keywords: "dart flutter pub.dev pubspec soup mobile 3.1.1",
     url: "platforms.html#dart",
     excerpt: "dart pub add webweavex — pure Dart with a BeautifulSoup-parity HTML engine."
   },
   {
-    title: "Java — io.github.piyush-mishra-00:webweavex:3.1.0",
+    title: "Java — io.github.piyush-mishra-00:webweavex:3.1.1",
     keywords: "java maven central pom gradle io.github.piyush-mishra-00 spring boot jvm",
     url: "platforms.html#java",
-    excerpt: "Published on Maven Central (io.github.piyush-mishra-00:webweavex:3.1.0) and buildable from the java branch."
+    excerpt: "Published on Maven Central (io.github.piyush-mishra-00:webweavex:3.1.1) and buildable from the java branch."
   },
   {
     title: "Kotlin — self-contained JAR",
     keywords: "kotlin jar gradle android kmp runtimekernel webweavex extractionpipeline dist download",
     url: "platforms.html#kotlin",
-    excerpt: "Download self-contained webweavex-kotlin-3.1.0.jar (with WebWeaveX.extract & kotlin-stdlib bundled) from the kotlin branch."
+    excerpt: "Download self-contained webweavex-kotlin-3.1.1.jar (with WebWeaveX.extract & kotlin-stdlib bundled) from the kotlin branch."
   },
   {
     title: "Overview",
@@ -61,9 +61,9 @@ window.SEARCH_INDEX = [
   },
   {
     title: "SDK Matrix",
-    keywords: "python javascript typescript dart java kotlin pypi npm maven pub.dev sdk matrix version 3.1.0",
+    keywords: "python javascript typescript dart java kotlin pypi npm maven pub.dev sdk matrix version 3.1.1",
     url: "#sdk-matrix",
-    excerpt: "SDK matrix covering Python, JS/TS, Dart, Java, and Kotlin native packages at v3.1.0."
+    excerpt: "SDK matrix covering Python, JS/TS, Dart, Java, and Kotlin native packages at v3.1.1."
   },
   {
     title: "Quick Start",
@@ -109,7 +109,7 @@ window.SEARCH_INDEX = [
   },
   {
     title: "Ecosystem Roadmap",
-    keywords: "roadmap v3.1.0 rust go telemetry opentelemetry upcoming planned",
+    keywords: "roadmap v3.1.1 rust go telemetry opentelemetry upcoming planned",
     url: "#roadmap",
     excerpt: "Upcoming features: Rust worker, Go sidecar, telemetry connectors."
   },

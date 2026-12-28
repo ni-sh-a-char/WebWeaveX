@@ -4,8 +4,8 @@
 
 | Version | Supported | Security Maintenance |
 |:---|:---|:---|
-| **v3.1.0** | ✅ Yes | Full Security Maintenance & Patching |
-| < 3.1.0 | ❌ No | Deprecated |
+| **v3.1.1** | ✅ Yes | Full Security Maintenance & Patching |
+| < 3.1.1 | ❌ No | Deprecated |
 
 ---
 

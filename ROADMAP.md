@@ -4,7 +4,7 @@
 
 ## Released Milestones
 
-- [x] **v3.1.0 Unified Multi-SDK Release (extending v3.1.0/v3.1.0):** Python 3.1.0 (PyPI), JavaScript 3.1.0 (npm), Dart 3.1.0 (pub.dev), Java 3.1.0 (`io.github.piyush-mishra-00:webweavex`), and Kotlin 3.1.0 (self-contained fat JAR) with Kaalka v5 + PBKDF2-HMAC-SHA256 + AES-256-GCM 5-SDK parity.
+- [x] **v3.1.1 Unified Multi-SDK Release (extending v3.1.1/v3.1.1):** Python 3.1.1 (PyPI), JavaScript 3.1.1 (npm), Dart 3.1.1 (pub.dev), Java 3.1.1 (`io.github.piyush-mishra-00:webweavex`), and Kotlin 3.1.1 (self-contained fat JAR) with Kaalka v5 + PBKDF2-HMAC-SHA256 + AES-256-GCM 5-SDK parity.
 - [x] **Ecosystem Portal:** Launched interactive GitHub Pages documentation portal with live fuzzy search, dark mode, and SDK selector.
 - [x] **AI Agent Integration:** Standardized Intermediate Representation (IR) graphs and system prompt recipes.
 
@@ -12,8 +12,8 @@
 
 | Language | Target Branch | Objective | Status |
 |:---|:---|:---|:---|
-| Rust | `rust` | High-performance WASM / native extraction workers | Planned (v3.1.0) |
-| Go | `go` | Kubernetes sidecar deployment agents | Planned (v3.1.0) |
+| Rust | `rust` | High-performance WASM / native extraction workers | Planned (v3.1.1) |
+| Go | `go` | Kubernetes sidecar deployment agents | Planned (v3.1.1) |
 
 ## Future Expansion (v3.2.0+)
 
