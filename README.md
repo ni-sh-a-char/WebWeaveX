@@ -2,7 +2,7 @@
 
 **A deterministic, cross-language web intelligence library for AI-native infrastructure.**
 
-[![Version](https://img.shields.io/badge/version-1.0.0-blue)](https://github.com/PIYUSH-MISHRA-00/WebWeaveX)
+[![Version](https://img.shields.io/badge/version-1.0.0-blue)](https://github.com/ni-sh-a-char/WebWeaveX)
 [![License](https://img.shields.io/badge/license-Apache%202.0-green)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.9+-yellow)](implementations/python)
 [![Node.js](https://img.shields.io/badge/node-18+-yellow)](implementations/node)
@@ -33,7 +33,7 @@ WebWeaveX is a **production-grade library** (like `requests`, `numpy`, `axios`) 
 - Deterministic — same input always produces identical output
 - Cross-language consistent — Python, Node.js, Java, Kotlin, Dart produce matching results
 - AI-agent ready — built for LLM integration, RAG pipelines, and autonomous agents
-- Production-ready — fully validated with 35+ automated tests
+- Production-ready — validated by `validate_full_system.py` (25/25 checks passing)
 
 ---
 
@@ -235,7 +235,9 @@ python core/test_runner/validate_full_system.py
 - Streaming correctness
 - Performance (<5s for 100 runs)
 
-**Current Status:** 35/35 tests passing (100%)
+**Current Status:** 25/25 checks passing in `core/test_runner/validate_full_system.py` (100%)
+
+> **Note:** For the current `v3.0.1` Python and `v3.0.0` JS/Dart/Java/Kotlin production SDKs, see [`main`](https://github.com/ni-sh-a-char/WebWeaveX).
 
 ---
 
@@ -288,8 +290,8 @@ WebWeaveX aims to become the **universal interface layer** for web intelligence 
 
 ## Support
 
-- **Issues:** https://github.com/PIYUSH-MISHRA-00/WebWeaveX/issues
-- **Discussions:** https://github.com/PIYUSH-MISHRA-00/WebWeaveX/discussions
+- **Issues:** https://github.com/ni-sh-a-char/WebWeaveX/issues
+- **Discussions:** https://github.com/ni-sh-a-char/WebWeaveX/discussions
 
 ---
 
