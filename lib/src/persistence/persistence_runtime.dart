@@ -10,6 +10,8 @@
 import 'dart:convert';
 import 'dart:io';
 
+import '../crypto/kaalka_aes_gcm.dart'
+    show kaalkaAesGcmAlgorithm, sealKaalkaAesGcm, unsealKaalkaAesGcm;
 import '../crypto/kaalka_runtime.dart' show encryptValue, decryptValue;
 
 const _maxSessionBytes = 10000000;
@@ -126,15 +128,13 @@ Map<String, dynamic> encryptSessionState(
   if (serialized.length > _maxSessionBytes) {
     serialized = serialized.substring(0, _maxSessionBytes);
   }
-  // encrypt_value returns an envelope dict; we spread it then add fields.
-  final encrypted = <String, dynamic>{
-    'encrypted': encryptValue(serialized, key),
-    'algorithm': 'webweavex-formula+kaalka@5.0.0',
-    'deterministic': true,
-    'bounded': true,
-  };
+  final sealed = sealKaalkaAesGcm(serialized, key);
   return <String, dynamic>{
-    ...encrypted,
+    'encrypted': sealed,
+    'algorithm': kaalkaAesGcmAlgorithm,
+    'kdf': 'PBKDF2-HMAC-SHA256',
+    'cipher': 'AES-256-GCM',
+    'deterministic': true,
     'payload_type': 'session',
     'bounded': true,
   };
@@ -146,16 +146,14 @@ Map<String, dynamic> decryptSessionState(
   String key,
 ) {
   final ciphertext = (payload['encrypted'] ?? '').toString();
-  // Python decrypt_value(...)["decrypted"] is always the UTF-8 string.
-  final raw = decryptValue(ciphertext, key);
-  final text = raw is String ? raw : _compactSorted(raw);
+  final text = unsealKaalkaAesGcm(ciphertext, key);
   final bounded = text.length > _maxSessionBytes
       ? text.substring(0, _maxSessionBytes)
       : text;
   final session = jsonDecode(bounded);
   return <String, dynamic>{
     'session': session,
-    'algorithm': 'kaalka',
+    'algorithm': kaalkaAesGcmAlgorithm,
     'deterministic': true,
     'bounded': true,
   };
@@ -469,7 +467,8 @@ Map<String, dynamic> authenticateRuntime(
 
   if (method == 'cookie_injection') {
     final cookies = List<dynamic>.from(
-        (credentials['cookies'] as List<dynamic>?) ?? <dynamic>[]);
+      (credentials['cookies'] as List<dynamic>?) ?? <dynamic>[],
+    );
     return <String, dynamic>{
       'authenticated': true,
       'method': method,
@@ -480,7 +479,8 @@ Map<String, dynamic> authenticateRuntime(
 
   if (method == 'token_injection') {
     final tokens = List<dynamic>.from(
-        (credentials['tokens'] as List<dynamic>?) ?? <dynamic>[]);
+      (credentials['tokens'] as List<dynamic>?) ?? <dynamic>[],
+    );
     return <String, dynamic>{
       'authenticated': true,
       'method': method,

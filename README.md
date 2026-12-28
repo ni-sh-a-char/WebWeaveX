@@ -12,11 +12,11 @@
   <a href="https://pub.dev/packages/webweavex"><img src="https://img.shields.io/pub/v/webweavex?style=flat-square&logo=dart&logoColor=white" alt="pub.dev version"/></a>
   <img src="https://img.shields.io/badge/Dart-3.3%2B-0175C6?style=flat-square&logo=dart&logoColor=white" alt="Dart 3.3+"/>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-2EA44F?style=flat-square" alt="Apache 2.0"/></a>
-  <img src="https://img.shields.io/badge/tests-604%20passing-22c55e?style=flat-square" alt="Tests passing"/>
+  <img src="https://img.shields.io/badge/tests-610%20passing-22c55e?style=flat-square" alt="Tests passing"/>
   <img src="https://img.shields.io/badge/build-passing-22c55e?style=flat-square" alt="Build passing"/>
   <img src="https://img.shields.io/badge/deterministic%20runtime-0ea5e9?style=flat-square" alt="Deterministic runtime"/>
   <img src="https://img.shields.io/badge/replay--safe-14b8a6?style=flat-square" alt="Replay-safe"/>
-  <img src="https://img.shields.io/badge/Kaalka-verified-7c3aed?style=flat-square" alt="Kaalka verified"/>
+  <img src="https://img.shields.io/badge/Kaalka-v5%20%2B%20AES--256--GCM-7c3aed?style=flat-square" alt="Kaalka verified"/>
   <img src="https://img.shields.io/badge/production%20ready-15803d?style=flat-square" alt="Production ready"/>
   <img src="https://img.shields.io/badge/OSS-infrastructure-64748b?style=flat-square" alt="Open Source"/>
 </p>
